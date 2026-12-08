@@ -71,7 +71,7 @@
   },
   {
     "id": 3555396,
-    "title": "Odyssey",
+    "title": "The Odyssey",
     "author": "Homer",
     "cover": "https://bookwise.com/product/cover/576540901441235715/odyssey-homer-and-homer?w=320",
     "finished": "2026-09-04",
@@ -111,7 +111,7 @@
   },
   {
     "id": 3555876,
-    "title": "On the Calculation of Volume",
+    "title": "On the Calculation of Volume (Book I): Shortlisted for the 2025 International Booker Prize",
     "author": "Solvej Balle",
     "cover": "https://bookwise.com/product/cover/576540901858838412/on-the-calculation-of-volume-book-i-shortlisted-for-the-2025-international-booker-prize-solvej-balle?w=320",
     "finished": "2026-06-05",
@@ -143,11 +143,11 @@
     "id": 3555423,
     "title": "Korea: A Very Short Introduction",
     "author": "Michael J. Seth",
-    "cover": "",
+    "cover": "https://bookwise.com/product/cover/579144544774741242/korea-a-very-short-introduction-very-short-introductions-michael-j-seth?w=320",
     "finished": "2026-05-03",
     "rating": 5,
     "review": null,
-    "url": null
+    "url": "https://readwise.io/books/9780192566522/"
   },
   {
     "id": 3555414,
@@ -681,13 +681,13 @@
   },
   {
     "id": 3556130,
-    "title": "Dare to Lead",
+    "title": "Dare to Lead: Brave Work. Tough Conversations. Whole Hearts.",
     "author": "Brené Brown",
-    "cover": "https://readwise.io/books/product/cover/576523309261149258/dare-to-lead-brave-work-tough-conversations-whole-hearts-brene-brown?w=320",
+    "cover": "https://bookwise.com/product/cover/579144546055737243/dare-to-lead-brave-work-tough-conversations-whole-hearts-brene-brown?w=320",
     "finished": "2024-01-13",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9780399592522/"
+    "url": "https://readwise.io/books/9781473562523/"
   },
   {
     "id": 3556172,
@@ -801,13 +801,13 @@
   },
   {
     "id": 3556243,
-    "title": "What Is ChatGPT Doing... and Why Does It Work?",
+    "title": "What Is ChatGPT Doing ... and Why Does It Work?",
     "author": "Stephen Wolfram",
-    "cover": "https://readwise.io/books/product/cover/576523310441107549/what-is-chatgpt-doing-and-why-does-it-work-stephen-wolfram?w=320",
+    "cover": "https://bookwise.com/product/cover/579144546161725540/what-is-chatgpt-doing-and-why-does-it-work-stephen-wolfram?w=320",
     "finished": "2023-08-17",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9781579550813/"
+    "url": "https://readwise.io/books/9781579550820/"
   },
   {
     "id": 3555823,
@@ -903,7 +903,7 @@
     "id": 3555873,
     "title": "Anarchism: A Very Short Introduction",
     "author": "Alex Prichard",
-    "cover": "https://readwise.io/books/product/cover/576523309060372353/anarchism-a-very-short-introduction-alex-prichard?w=320",
+    "cover": "https://bookwise.com/product/cover/579144544774722310/anarchism-a-very-short-introduction-very-short-introductions-alex-prichard?w=320",
     "finished": "2023-04-10",
     "rating": 4,
     "review": null,
@@ -962,12 +962,12 @@
   {
     "id": 3555992,
     "title": "Managing to Change the World: The Nonprofit Manager's Guide to Getting Results",
-    "author": "Jerry Hauser Alison Green",
-    "cover": "https://readwise.io/books/product/cover/577314958351761377/managing-to-change-the-world-the-nonprofit-managers-guide-to-getting-results-alison-green-and-jerry-hauser?w=320",
+    "author": "Alison Green",
+    "cover": "https://bookwise.com/product/cover/579144545700380634/managing-to-change-the-world-the-nonprofit-manager-s-guide-to-getting-results-alison-green?w=320",
     "finished": "2022-10-12",
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9781118205921/"
+    "url": "https://readwise.io/books/9781118205914/"
   },
   {
     "id": 3555982,
@@ -1022,12 +1022,12 @@
   {
     "id": 3556032,
     "title": "Nonviolent Communication: A Language of Life: Life-Changing Tools for Healthy Relationships (Nonviolent Communication Guides)",
-    "author": "Deepak Chopra Marshall B. Rosenberg",
-    "cover": "https://readwise.io/books/product/cover/576523310753562017/nonviolent-communication-a-language-of-life-life-changing-tools-for-healthy-relationships-marshall-b-rosenberg?w=320",
+    "author": "Marshall B. Rosenberg",
+    "cover": "https://bookwise.com/product/cover/579144546474180260/nonviolent-communication-a-language-of-life-life-changing-tools-for-healthy-relationships-nonviolent-communication-guides-marshall-b-rosenberg?w=320",
     "finished": "2022-07-05",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9781892005281/"
+    "url": "https://readwise.io/books/9781892005540/"
   },
   {
     "id": 3556035,
@@ -1211,7 +1211,7 @@
   },
   {
     "id": 5137052,
-    "title": "Overstory",
+    "title": "The Overstory",
     "author": "Richard Powers",
     "cover": "https://bookwise.com/product/cover/576540901441236691/overstory-a-novel-richard-powers?w=320",
     "finished": null,
@@ -1361,7 +1361,7 @@
   },
   {
     "id": 3556153,
-    "title": "American Gods",
+    "title": "American Gods: The Tenth Anniversary Edition",
     "author": "Neil Gaiman",
     "cover": "https://bookwise.com/product/cover/576927929202687894/american-gods-the-tenth-anniversary-edition-a-novel-neil-gaiman?w=320",
     "finished": null,
