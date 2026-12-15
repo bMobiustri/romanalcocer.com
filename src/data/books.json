@@ -1,5 +1,25 @@
 [
   {
+    "id": 3547179,
+    "title": "The Art of Inquiry: Meditations on Living Wisdom",
+    "author": "Andrew Taggart",
+    "cover": "https://bookwise.com/product/cover/579144563575740941/none-none?w=320",
+    "finished": "2026-12-11",
+    "rating": null,
+    "review": null,
+    "url": "https://readwise.io/books/9798993566221/"
+  },
+  {
+    "id": 10156537,
+    "title": "Things Become Other Things",
+    "author": "Craig Mod",
+    "cover": "https://bookwise.com/product/cover/579250098292173780/things-become-other-things-a-walking-memoir-craig-mod?w=320",
+    "finished": "2026-12-09",
+    "rating": null,
+    "review": null,
+    "url": "https://readwise.io/books/9780593732564/"
+  },
+  {
     "id": 8482179,
     "title": "Foundation",
     "author": "Isaac Asimov",
@@ -23,11 +43,11 @@
     "id": 3555516,
     "title": "Flesh",
     "author": "David Szalay",
-    "cover": "https://bookwise.com/product/cover/577209406099411772/flesh-a-novel-david-szalay-and-david-szalay?w=320",
+    "cover": "https://bookwise.com/product/cover/576523310843679535/flesh-a-novel-booker-prize-winner-david-szalay?w=320",
     "finished": "2026-11-05",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9781982122812/"
+    "url": "https://readwise.io/books/9781982122799/"
   },
   {
     "id": 5139776,
@@ -50,10 +70,20 @@
     "url": "https://readwise.io/books/9780606394604/"
   },
   {
+    "id": 3557316,
+    "title": "Scientific Principles of Hypertrophy Training",
+    "author": "Dr. Mike Israetel",
+    "cover": "https://bookwise.com/product/cover/579144764582198681/scientific-principles-of-hypertrophy-training-renaissance-periodization-book-1-dr-mike-israetel?w=320",
+    "finished": "2026-09-30",
+    "rating": null,
+    "review": null,
+    "url": "https://readwise.io/books/10000000023961/"
+  },
+  {
     "id": 3555364,
-    "title": "Lincoln's Virtues: An Ethical Biography",
+    "title": "Lincoln's Virtues",
     "author": "William Lee Miller",
-    "cover": "https://covers.openlibrary.org/b/id/225468-M.jpg",
+    "cover": "https://bookwise.com/product/cover/576523309237258469/lincolns-virtues-an-ethical-biography-william-lee-miller?w=320",
     "finished": "2026-09-28",
     "rating": null,
     "review": null,
@@ -63,11 +93,11 @@
     "id": 3555368,
     "title": "Theo of Golden",
     "author": "Allen Levi",
-    "cover": "https://bookwise.com/product/cover/577209405785525496/theo-of-golden-a-novel-allen-levi?w=320",
+    "cover": "https://bookwise.com/product/cover/576523310529793248/theo-of-golden-allen-levi?w=320",
     "finished": "2026-09-16",
     "rating": 2,
     "review": null,
-    "url": "https://readwise.io/books/9781668236536/"
+    "url": "https://readwise.io/books/9781668236512/"
   },
   {
     "id": 3555396,
@@ -93,11 +123,21 @@
     "id": 3555395,
     "title": "Fifty Degrees Below",
     "author": "Kim Stanley Robinson",
-    "cover": "https://readwise.io/books/product/cover/576945521334027841/fifty-degrees-below-kim-stanley-robinson?w=320",
+    "cover": "https://bookwise.com/product/cover/579250098252343291/fifty-degrees-below-kim-stanley-robinson?w=320",
     "finished": "2026-08-09",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9780007405121/"
+    "url": "https://readwise.io/books/9780553902075/"
+  },
+  {
+    "id": 3555390,
+    "title": "The New Encyclopedia of Modern Bodybuilding",
+    "author": "Bill Dobbins Arnold Schwarzenegger",
+    "cover": "https://bookwise.com/product/cover/577209405568986091/the-new-encyclopedia-of-modern-bodybuilding-the-bible-of-bodybuilding-fully-updated-and-revis-arnold-schwarzenegger-and-bill-dobbins?w=320",
+    "finished": "2026-08-01",
+    "rating": 3,
+    "review": null,
+    "url": "https://readwise.io/books/9781451697131/"
   },
   {
     "id": 3555405,
@@ -133,11 +173,11 @@
     "id": 3555419,
     "title": "A World Appears",
     "author": "Michael Pollan",
-    "cover": "https://bookwise.com/product/cover/579250099683323220/a-world-appears-a-journey-into-consciousness-michael-pollan?w=320",
+    "cover": "https://bookwise.com/product/cover/576523310846438727/a-world-appears-a-journey-into-consciousness-michael-pollan?w=320",
     "finished": "2026-05-06",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9781984882004/"
+    "url": "https://readwise.io/books/9781984881991/"
   },
   {
     "id": 3555423,
@@ -171,9 +211,9 @@
   },
   {
     "id": 3555416,
-    "title": "The Intellectual Life: Its Spirit, Conditions, Methods",
-    "author": "Antonin Sertillanges",
-    "cover": "https://readwise.io/books/product/cover/576523309674763198/the-intellectual-life-its-spirit-conditions-methods-a-g-sertillanges?w=320",
+    "title": "The Intellectual Life",
+    "author": "A G Sertillanges",
+    "cover": "https://bookwise.com/product/cover/576523309674763198/the-intellectual-life-its-spirit-conditions-methods-a-g-sertillanges?w=320",
     "finished": "2026-03-06",
     "rating": null,
     "review": null,
@@ -183,7 +223,7 @@
     "id": 3555471,
     "title": "Becoming a Supple Leopard",
     "author": "Kelly Starrett",
-    "cover": "https://readwise.io/books/product/cover/576523310490157570/becoming-a-supple-leopard-2nd-edition-the-ultimate-guide-to-resolving-pain-preventing-injury-and-optimizing-athletic-performance-kelly-starrett-and-glen-cordoza?w=320",
+    "cover": "https://bookwise.com/product/cover/579144546518783304/becoming-a-supple-leopard-1st-edition-the-ultimate-guide-to-resolving-pain-preventing-injury-and-opti-none?w=320",
     "finished": "2026-03-02",
     "rating": 3,
     "review": null,
@@ -233,7 +273,7 @@
     "id": 3555473,
     "title": "Looking After Your Books",
     "author": "Francesca Galligan",
-    "cover": "https://readwise.io/books/product/cover/576523310712803010/looking-after-your-books-francesca-galligan?w=320",
+    "cover": "https://bookwise.com/product/cover/576523310712803010/looking-after-your-books-francesca-galligan?w=320",
     "finished": "2026-01-22",
     "rating": 4,
     "review": null,
@@ -263,11 +303,11 @@
     "id": 3555817,
     "title": "Say What You Mean",
     "author": "Oren Jay Sofer",
-    "cover": "https://bookwise.com/product/cover/579250098533283111/say-what-you-mean-a-mindful-approach-to-nonviolent-communication-oren-sofer?w=320",
+    "cover": "https://bookwise.com/product/cover/576523310473362569/say-what-you-mean-a-mindful-approach-to-nonviolent-communication-oren-jay-sofer?w=320",
     "finished": "2025-12-17",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9780834841895/"
+    "url": "https://readwise.io/books/9781611805833/"
   },
   {
     "id": 3555507,
@@ -282,12 +322,12 @@
   {
     "id": 3555807,
     "title": "The Picture of Dorian Gray",
-    "author": "John Osborne Oscar Wilde",
-    "cover": "https://bookwise.com/product/cover/576681640385393296/the-picture-of-dorian-gray-oscar-wilde-and-john-osborne?w=320",
+    "author": "Oscar Wilde",
+    "cover": "https://bookwise.com/product/cover/576523309002996306/the-picture-of-dorian-gray-oscar-wilde-and-oscar-wilde?w=320",
     "finished": "2025-12-14",
     "rating": 3,
     "review": null,
-    "url": "https://readwise.io/books/9781849436816/"
+    "url": "https://readwise.io/books/9780141439570/"
   },
   {
     "id": 3555792,
@@ -312,12 +352,12 @@
   {
     "id": 3555813,
     "title": "The Best Short Stories 2025",
-    "author": "Edward P. Jones",
-    "cover": "https://bookwise.com/product/cover/579250098292130855/the-best-short-stories-2025-the-o-henry-prize-winners?w=320",
+    "author": "Edward P Jones, Jenny Minton Quigley, Jenny Minton",
+    "cover": "https://bookwise.com/product/cover/576523309455246344/the-best-short-stories-2025-the-o-henry-prize-winners-edward-p-jones-jenny-minton-quigley-and-jenny-minton?w=320",
     "finished": "2025-12-07",
     "rating": 5,
     "review": null,
-    "url": "https://readwise.io/books/9780593689639/"
+    "url": "https://readwise.io/books/9780593689608/"
   },
   {
     "id": 3555797,
@@ -373,21 +413,21 @@
     "id": 3555847,
     "title": "A Moveable Feast",
     "author": "Ernest Hemingway",
-    "cover": "https://readwise.io/books/product/cover/576523309546390373/a-moveable-feast-ernest-hemingway?w=320",
+    "cover": "https://bookwise.com/product/cover/577209404860526251/a-moveable-feast-ernest-hemingway?w=320",
     "finished": "2025-07-28",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9780684833637/"
+    "url": "https://readwise.io/books/9780743237291/"
   },
   {
     "id": 3555862,
     "title": "Neuromancer",
     "author": "William Gibson",
-    "cover": "https://readwise.io/books/product/cover/576523309302564198/neuromancer-william-gibson?w=320",
+    "cover": "https://bookwise.com/product/cover/579250098799587676/neuromancer-william-gibson?w=320",
     "finished": "2025-07-10",
     "rating": 3,
     "review": null,
-    "url": "https://readwise.io/books/9780441007462/"
+    "url": "https://readwise.io/books/9781101146460/"
   },
   {
     "id": 3555858,
@@ -453,17 +493,17 @@
     "id": 3555917,
     "title": "Barbarian Days",
     "author": "William Finnegan",
-    "cover": "https://bookwise.com/product/cover/579250098396604960/barbarian-days-a-surfing-life-pulitzer-prize-winner-william-finnegan?w=320",
+    "cover": "https://bookwise.com/product/cover/576523310455760209/barbarian-days-a-surfing-life-william-finnegan?w=320",
     "finished": "2024-11-19",
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9780698163744/"
+    "url": "https://readwise.io/books/9781594203473/"
   },
   {
     "id": 3555923,
-    "title": "A River Runs Through It and Other Stories",
-    "author": "Norman Maclean",
-    "cover": "https://readwise.io/books/product/cover/577068666855405864/a-river-runs-through-it-and-other-stories-norman-maclean?w=320",
+    "title": "A River Runs through It and Other Stories",
+    "author": "Norman MacLean",
+    "cover": "https://bookwise.com/product/cover/577068666855405864/a-river-runs-through-it-and-other-stories-norman-maclean?w=320",
     "finished": "2024-10-15",
     "rating": null,
     "review": null,
@@ -503,31 +543,31 @@
     "id": 3555940,
     "title": "It",
     "author": "Stephen King",
-    "cover": "https://readwise.io/books/product/cover/576523310843684530/it-stephen-king?w=320",
+    "cover": "https://bookwise.com/product/cover/577209405618430192/it-stephen-king?w=320",
     "finished": "2024-08-25",
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9781982127794/"
+    "url": "https://readwise.io/books/9781501141232/"
   },
   {
     "id": 3556077,
     "title": "Slow Productivity",
     "author": "Cal Newport",
-    "cover": "https://bookwise.com/product/cover/579250098291986076/slow-productivity-the-lost-art-of-accomplishment-without-burnout-cal-newport?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309455101589/slow-productivity-the-lost-art-of-accomplishment-without-burnout-cal-newport?w=320",
     "finished": "2024-08-04",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9780593544860/"
+    "url": "https://readwise.io/books/9780593544853/"
   },
   {
     "id": 3556072,
     "title": "Moonbound",
     "author": "Robin Sloan",
-    "cover": "https://bookwise.com/product/cover/577033482631455416/moonbound-a-novel-robin-sloan?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309236167345/moonbound-robin-sloan?w=320",
     "finished": "2024-07-26",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9780374610616/"
+    "url": "https://readwise.io/books/9780374610609/"
   },
   {
     "id": 3555994,
@@ -541,13 +581,13 @@
   },
   {
     "id": 3555859,
-    "title": "The Art of Happiness at Work",
-    "author": "Dalai Lama XIV",
-    "cover": "https://covers.openlibrary.org/b/id/480585-M.jpg",
+    "title": "The Art Of Happiness At Work",
+    "author": "The Dalai Lama, Howard C. Cutler, Howard Cutler",
+    "cover": "https://bookwise.com/product/cover/576892746213203358/the-art-of-happiness-at-work-dalai-lama-howard-c-cutler-and-howard-cutler?w=320",
     "finished": "2024-07-11",
     "rating": 2,
     "review": "Recommended By: Saw it on a library shelf in the spiritual section, intrigued by the title.\n\n5-ish Sentence Summary: Lots of people are dissatisfied by work. Nearly everyone works, and it's a complex topic that is wrapped up in money, interacting with others, identity, ethics, and how we spend our time. Psychiatrist Howard Cutler interviews the Dalai Lama on these topics and intersperses it with his own thoughts, stories, and references. Everything is nuanced, try to be kind.\n\nRoman's Take: I'm not so sure what I wanted out of this book, but it wasn't really.. this. Cutler's writing is cliche, his anecdotes weren't well-integrated, and his ideas felt unfinished. I enjoyed reading the Dalai Lama's thoughts, but I had to wade through a lot of this book to get a few nuggets. Zero for two this year for me on transcribed/edited interviews as books.\n\nRecommended For: I'm not sure I'd recommend it to anyone? For philosophy at work, maybe check out Oliver Burkeman. For learning about Buddhism, I'd instead recommend Bhante Gunaratana (accessible), Bhikku Bodhi (technical), Jack Kornfield or Sharon Salzberg (Western) or Jon Kabat-Zinn (secular.",
-    "url": null
+    "url": "https://readwise.io/books/9781444713886/"
   },
   {
     "id": 3556005,
@@ -583,11 +623,11 @@
     "id": 3556069,
     "title": "King: A Life",
     "author": "Jonathan Eig",
-    "cover": "https://bookwise.com/product/cover/577033482631564478/king-a-life-jonathan-eig?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309235836031/king-a-life-jonathan-eig?w=320",
     "finished": "2024-05-12",
     "rating": 5,
     "review": null,
-    "url": "https://readwise.io/books/9780374719678/"
+    "url": "https://readwise.io/books/9780374279295/"
   },
   {
     "id": 3556045,
@@ -603,31 +643,31 @@
     "id": 3555863,
     "title": "The Power of Myth",
     "author": "Bill Moyers Joseph Campbell",
-    "cover": "https://bookwise.com/product/cover/579250098006235943/the-power-of-myth-joseph-campbell-and-bill-moyers?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309246975603/the-power-of-myth-joseph-campbell-joseph-campbell-and-bill-moyers?w=320",
     "finished": "2024-04-15",
     "rating": 4,
     "review": "Recommended By: Saw it at a book sale/Popular read. Was looking to read something to integrate ideas around ritual/ceremony and meaning in the face of abundant information.\n\n5-ish Sentence Summary: A transcribed extended interview with Joseph Campbell on the history of myths and rituals in various human societies. Myths and rituals help us understand what it means to be human, what is means to be an adult, what it means to live in a society (at large or in particular). We've lost some myths in the modern era, and their replacements don't necessarily do a good job of serving those purposes. The hero's journey (struggle, transformation) is a myth across all societies. Myths are always about the metaphor and what they mean to our own lives\n\nRoman's Take: This book started out amazing, striking, profound. And then a little bit redundant, unfounded, and somewhat -phobic. I think this could have read better if it was not a transcription of an interview because I kept reading Campbell as arrogant while interrupting or disregarding Moyers, but I'm sure it felt different in live dialogue. I really appreciate Campbell's wide knowledge however, he's certainly a prime example of a Generalist at work. 2.5-stars for most of the book but 5-stars for the first third.\n\nRecommended For: A survey of different ancient cultures. A refutation or counterbalance to today's frenetic knowledge management. Not recommended if the topic doesn't already interest you from the get-go, there's probably better works out there for an introduction.",
-    "url": "https://readwise.io/books/9780307794727/"
+    "url": "https://readwise.io/books/9780385418867/"
   },
   {
     "id": 3556194,
     "title": "The Killing Moon",
-    "author": "N.K. Jemisin",
-    "cover": "https://readwise.io/books/product/cover/576892745516619469/the-killing-moon-dreamblood-book-1-nk-jemisin?w=320",
+    "author": "N. K. Jemisin",
+    "cover": "https://bookwise.com/product/cover/576963113828869906/the-killing-moon-n-k-jemisin?w=320",
     "finished": "2024-04-13",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9780748129997/"
+    "url": "https://readwise.io/books/9780316202770/"
   },
   {
     "id": 3556142,
-    "title": "Waking Up: A Guide to Spirituality Without Religion",
+    "title": "Waking Up",
     "author": "Sam Harris",
-    "cover": "https://readwise.io/books/product/cover/576523310313192760/waking-up-a-guide-to-spirituality-without-religion-sam-harris?w=320",
+    "cover": "https://bookwise.com/product/cover/577209405568924991/waking-up-a-guide-to-spirituality-without-religion-sam-harris?w=320",
     "finished": "2024-03-13",
     "rating": 3,
     "review": "5-ish Sentence Summary\nThe human mind transcends all possible attempts to understand it. Sam Harris has done a lot of spiritual work. The field of neuroscience is still new and unfolding. Drugs can be pretty great. Religions can be pretty damaging.\n\nMy Take\nSome people don't appreciate The Beatles when they first hear them, because they sound like so many other bands today. What's underappreciated is that The Beatles were often the first to innovate those sounds, and that the other great bands were simply inspired by the songs of the Beatles. I feel like that's my situation with this book. Meditation, psychedelics, and spirituality without religion are all well-covered topics that have each gone through their own media cycle in popular culture by the time of my reading in 2024. But I suspect some of this was new territory for more people in 2014. So when one of my favorite literary bloggers, Maria Popova, blurbed the cover with \"an extraordinary and ambitious masterwork\", I hope that I'm just the kid that likes Tame Impala and doesn't think Sgt. Pepper's is anything new.\n\nRecommended For:\n- An introduction to meditation\n- Ideas on secular uses of psychedelics for spirituality",
-    "url": "https://readwise.io/books/9781451636024/"
+    "url": "https://readwise.io/books/9781451636031/"
   },
   {
     "id": 3556120,
@@ -643,7 +683,7 @@
     "id": 3556074,
     "title": "Buddhist Ethics: A Very Short Introduction",
     "author": "Damien Keown",
-    "cover": "https://readwise.io/books/product/cover/576523309060406788/buddhist-ethics-a-very-short-introduction-damien-keown?w=320",
+    "cover": "https://bookwise.com/product/cover/579144544774979290/buddhist-ethics-a-very-short-introduction-damien-keown?w=320",
     "finished": "2024-02-17",
     "rating": 4,
     "review": "Great book that assumes understanding of the introductory Buddhist concepts (four noble truths, eight-fold path) so it can focuses on applying them to modern ethical questions. Interesting sections on animal rights, lgbtqia+, euthanasia, and war. Helpful in remembering that Buddhism is comprised of humans, and human's aren't perfect, and there is no perfect contemplative system.",
@@ -653,11 +693,11 @@
     "id": 3556078,
     "title": "The Body",
     "author": "Bill Bryson",
-    "cover": "https://bookwise.com/product/cover/579250098083980535/the-body-a-guide-for-occupants-bill-bryson?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309247096038/the-body-a-guide-for-occupants-bill-bryson?w=320",
     "finished": "2024-02-15",
     "rating": 3,
     "review": "5-ish Sentence Summary:\nWoah, the body is pretty crazy right? Each component is in itself a dynamic and complex system. You know what else is crazy? All the people who have studied the body and the way humans have learned (and been wrong) about these vessels.\n\nRoman's Take:\nLike A Short History of Nearly Everything, I enjoy Bill Bryson's style -- everything about him represents his dual American-British citizenship (humor, accent, spellings). I wish I got more about how the body works: the purpose of the organs, how they function, etc. and less about the history of medical science. But I should have expected that since that's Bryson's bread and butter.\n\nRecommended if you:\n- Enjoy British witticisms.\n- Want to know about crazy shit people did in the past\n- Need a lay of the land of the basics of the human body, like me\n\nNot recommended if you:\n- Are looking for something beyond Anatomy and Biology 101\n- Don't like historical tangents",
-    "url": "https://readwise.io/books/9780385539319/"
+    "url": "https://readwise.io/books/9780385539302/"
   },
   {
     "id": 3556125,
@@ -672,12 +712,12 @@
   {
     "id": 3556158,
     "title": "No Bad Parts",
-    "author": "PhD Richard C. Schwartz",
-    "cover": "https://bookwise.com/product/cover/577033483940491493/no-bad-parts-healing-trauma-and-restoring-wholeness-with-the-internal-family-systems-model-richard-h-schwartz-richard-c-schwartz-richard-d-schwartz-and-richard-schwartz?w=320",
+    "author": "Richard C Schwartz",
+    "cover": "https://bookwise.com/product/cover/576523310545203422/no-bad-parts-healing-trauma-and-restoring-wholeness-with-the-internal-family-systems-model-richard-c-schwartz?w=320",
     "finished": "2024-01-17",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9781683646693/"
+    "url": "https://readwise.io/books/9781683646686/"
   },
   {
     "id": 3556130,
@@ -703,11 +743,11 @@
     "id": 3556133,
     "title": "Analog",
     "author": "Robert Hassan",
-    "cover": "https://bookwise.com/product/cover/579250097960813043/analog-robert-hassan?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309124101234/analog-robert-hassan?w=320",
     "finished": "2024-01-06",
     "rating": 3,
     "review": "Interesting and thought-provoking ideas, especially in redefining what \"analog\" even means besides \"non-digital\". Most of the ideas after that were technological determinism, re-spun. Some weak arguments at the end, including that the rise of automation in the workplace explains the obesity epidemic (?).",
-    "url": "https://readwise.io/books/9780262371827/"
+    "url": "https://readwise.io/books/9780262544498/"
   },
   {
     "id": 3556204,
@@ -881,9 +921,9 @@
   },
   {
     "id": 3555867,
-    "title": "After the Ecstasy, the Laundry: How the Heart Grows Wise on the Spiritual Path",
+    "title": "After the Ecstasy, the Laundry",
     "author": "Jack Kornfield",
-    "cover": "https://readwise.io/books/product/cover/576523309414935026/after-the-ecstasy-the-laundry-how-the-heart-grows-wise-on-the-spiritual-path-jack-kornfield?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309414935026/after-the-ecstasy-the-laundry-how-the-heart-grows-wise-on-the-spiritual-path-jack-kornfield?w=320",
     "finished": "2023-04-23",
     "rating": 5,
     "review": null,
@@ -1033,11 +1073,11 @@
     "id": 3556035,
     "title": "Digital Zettelkasten: Principles, Methods, & Examples",
     "author": "David Kadavy",
-    "cover": "https://readwise.io/books/product/cover/576523309440484834/digital-zettelkasten-principles-methods-examples-david-kadavy?w=320",
+    "cover": "https://bookwise.com/product/cover/579144764582198674/digital-zettelkasten-principles-methods-examples-david-kadavy?w=320",
     "finished": "2022-05-30",
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9780578928098/"
+    "url": "https://readwise.io/books/10000000023954/"
   },
   {
     "id": 3556190,
@@ -1063,11 +1103,11 @@
     "id": 3556050,
     "title": "Green Mars",
     "author": "Kim Stanley Robinson",
-    "cover": "https://readwise.io/books/product/cover/576523309454915585/green-mars-kim-stanley-robinson?w=320",
+    "cover": "https://bookwise.com/product/cover/579250098252339502/green-mars-kim-stanley-robinson?w=320",
     "finished": "2022-03-23",
     "rating": 5,
     "review": null,
-    "url": "https://readwise.io/books/9780593358849/"
+    "url": "https://readwise.io/books/9780553898286/"
   },
   {
     "id": 3556087,
@@ -1113,11 +1153,11 @@
     "id": 3556211,
     "title": "Breath",
     "author": "James Nestor",
-    "cover": "https://bookwise.com/product/cover/579250098433654846/breath-the-new-science-of-a-lost-art-james-nestor?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309596770352/breath-the-new-science-of-a-lost-art-james-nestor?w=320",
     "finished": "2021-12-27",
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9780735213630/"
+    "url": "https://readwise.io/books/9780735213616/"
   },
   {
     "id": 3556219,
@@ -1143,11 +1183,11 @@
     "id": 3556206,
     "title": "Red Mars",
     "author": "Kim Stanley Robinson",
-    "cover": "https://readwise.io/books/product/cover/576523309454915561/red-mars-kim-stanley-robinson?w=320",
+    "cover": "https://bookwise.com/product/cover/579250098252339495/red-mars-kim-stanley-robinson?w=320",
     "finished": "2021-10-30",
     "rating": 5,
     "review": null,
-    "url": "https://readwise.io/books/9780593358825/"
+    "url": "https://readwise.io/books/9780553898279/"
   },
   {
     "id": 3556227,
@@ -1161,53 +1201,83 @@
   },
   {
     "id": 3556201,
-    "title": "PIHKAL",
+    "title": "Pihkal",
     "author": "Ann Shulgin Alexander Shulgin",
-    "cover": "https://bookwise.com/product/cover/576540902010610768/pihkal-a-chemical-love-story-sasha-shulgin-and-ann-shulgin?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309824566345/pihkal-a-chemical-love-story-alexander-shulgin-and-ann-shulgin?w=320",
     "finished": "2021-07-29",
     "rating": 5,
     "review": null,
-    "url": "https://readwise.io/books/9780963009616/"
+    "url": "https://readwise.io/books/9780963009609/"
   },
   {
     "id": 3556184,
-    "title": "Drug Use for Grown-Ups: Chasing Liberty in the Land of Fear",
-    "author": "Carl L. Hart",
-    "cover": "https://readwise.io/books/product/cover/576523309963538401/drug-use-for-grown-ups-chasing-liberty-in-the-land-of-fear-carl-l-hart?w=320",
+    "title": "Drug Use for Grown-Ups",
+    "author": "Dr. Carl L. Hart",
+    "cover": "https://bookwise.com/product/cover/579250098800422874/drug-use-for-grown-ups-chasing-liberty-in-the-land-of-fear-dr-carl-l-hart?w=320",
     "finished": "2021-04-20",
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9781101981665/"
+    "url": "https://readwise.io/books/9781101981658/"
+  },
+  {
+    "id": 3556248,
+    "title": "How to Take Smart Notes: One Simple Technique to Boost Writing, Learning and Thinking – for Students, Academics and Nonfiction Book Writers",
+    "author": "Sönke Ahrens",
+    "cover": "https://readwise.io/books/product/cover/576523312843995537/how-to-take-smart-notes-one-simple-technique-to-boost-writing-learning-and-thinking-sonke-ahrens?w=320",
+    "finished": "2021-03-01",
+    "rating": 4,
+    "review": null,
+    "url": "https://readwise.io/books/9783982438801/"
   },
   {
     "id": 3556198,
-    "title": "Sister Outsider: Essays and Speeches",
+    "title": "Sister Outsider",
     "author": "Audre Lorde",
-    "cover": "https://readwise.io/books/product/cover/576523309004691178/sister-outsider-essays-and-speeches-audre-lorde?w=320",
+    "cover": "https://bookwise.com/product/cover/579250098006250265/sister-outsider-essays-and-speeches-audre-lorde?w=320",
     "finished": "2021-02-23",
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9780143134442/"
+    "url": "https://readwise.io/books/9780307809049/"
   },
   {
     "id": 3556255,
     "title": "War and Peace",
-    "author": "Leo Tolstoy",
-    "cover": "https://readwise.io/books/product/cover/577068668153815625/war-and-peace-the-graphic-novel-leo-tolstoy?w=320",
+    "author": "Andrew D. Kaufman Leo Tolstoy",
+    "cover": "https://bookwise.com/product/cover/577209405594078437/war-and-peace-with-bonus-material-from-give-war-and-peace-a-chance-by-andrew-d-kaufman-leo-tolstoy?w=320",
     "finished": "2019-06-30",
     "rating": 5,
     "review": null,
-    "url": "https://readwise.io/books/9781524881993/"
+    "url": "https://readwise.io/books/9781476789477/"
+  },
+  {
+    "id": 3556065,
+    "title": "Unbroken",
+    "author": "Laura Hillenbrand",
+    "cover": "https://bookwise.com/product/cover/576523310261620904/unbroken-a-world-war-ii-story-of-survival-resilience-and-redemption-laura-hillenbrand?w=320",
+    "finished": "2018-01-01",
+    "rating": null,
+    "review": null,
+    "url": "https://readwise.io/books/9781400064168/"
+  },
+  {
+    "id": 3556056,
+    "title": "The Power Broker (Pulitzer Prize Winner)",
+    "author": "Robert A Caro",
+    "cover": "https://bookwise.com/product/cover/576523309256276977/the-power-broker-robert-moses-and-the-fall-of-new-york-robert-a-caro?w=320",
+    "finished": "2017-01-01",
+    "rating": null,
+    "review": null,
+    "url": "https://readwise.io/books/9780394720241/"
   },
   {
     "id": 3555666,
-    "title": "Too High to Fail: Cannabis and the New Green Economic Revolution",
+    "title": "Too High to Fail",
     "author": "Doug Fine",
-    "cover": "https://readwise.io/books/product/cover/576523310453964349/too-high-to-fail-cannabis-and-the-new-green-economic-revolution-doug-fine?w=320",
+    "cover": "https://bookwise.com/product/cover/579250098800030111/too-high-to-fail-cannabis-and-the-new-green-economic-revolution-doug-fine?w=320",
     "finished": "2013-12-13",
     "rating": 3,
     "review": null,
-    "url": "https://readwise.io/books/9781592407613/"
+    "url": "https://readwise.io/books/9781101588895/"
   },
   {
     "id": 5137052,
@@ -1220,24 +1290,44 @@
     "url": "https://readwise.io/books/9780393635539/"
   },
   {
+    "id": 3557445,
+    "title": "The Left Hand of Darkness",
+    "author": "Ursula K. Le Guin",
+    "cover": "https://bookwise.com/product/cover/579250098800106614/the-left-hand-of-darkness-50th-anniversary-edition-ursula-k-le-guin?w=320",
+    "finished": null,
+    "rating": null,
+    "review": null,
+    "url": "https://readwise.io/books/9781101665398/"
+  },
+  {
+    "id": 3557368,
+    "title": "Waking Up",
+    "author": "Sam Harris",
+    "cover": "https://bookwise.com/product/cover/577209405568924991/waking-up-a-guide-to-spirituality-without-religion-sam-harris?w=320",
+    "finished": null,
+    "rating": null,
+    "review": null,
+    "url": "https://readwise.io/books/9781451636031/"
+  },
+  {
+    "id": 3557339,
+    "title": "The Ministry for the Future",
+    "author": "Kim Stanley Robinson",
+    "cover": "https://bookwise.com/product/cover/576892745084789634/the-ministry-for-the-future-a-novel-kim-stanley-robinson?w=320",
+    "finished": null,
+    "rating": null,
+    "review": null,
+    "url": "https://readwise.io/books/9780316300162/"
+  },
+  {
     "id": 3556266,
     "title": "Of Mice and Men",
     "author": "John Steinbeck",
-    "cover": "https://bookwise.com/product/cover/579250099139075120/of-mice-and-men-john-steinbeck?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309003557406/of-mice-and-men-john-steinbeck?w=320",
     "finished": null,
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9781440633904/"
-  },
-  {
-    "id": 3556248,
-    "title": "How to Take Smart Notes: One Simple Technique to Boost Writing, Learning and Thinking – for Students, Academics and Nonfiction Book Writers",
-    "author": "Sönke Ahrens",
-    "cover": "https://readwise.io/books/product/cover/576523312843995537/how-to-take-smart-notes-one-simple-technique-to-boost-writing-learning-and-thinking-sonke-ahrens?w=320",
-    "finished": null,
-    "rating": 4,
-    "review": null,
-    "url": "https://readwise.io/books/9783982438801/"
+    "url": "https://readwise.io/books/9780142000670/"
   },
   {
     "id": 3556236,
@@ -1251,9 +1341,9 @@
   },
   {
     "id": 3556224,
-    "title": "The Doors of Perception & Heaven and Hell",
+    "title": "The Doors of Perception and Heaven and Hell",
     "author": "Aldous Huxley",
-    "cover": "https://readwise.io/books/product/cover/576927929202471124/the-doors-of-perception-and-heaven-and-hell-aldous-huxley?w=320",
+    "cover": "https://bookwise.com/product/cover/576927929202471124/the-doors-of-perception-and-heaven-and-hell-aldous-huxley?w=320",
     "finished": null,
     "rating": 4,
     "review": null,
@@ -1261,9 +1351,9 @@
   },
   {
     "id": 3556193,
-    "title": "Sapiens: A Brief History of Humankind",
+    "title": "Sapiens",
     "author": "Yuval Noah Harari",
-    "cover": "https://readwise.io/books/product/cover/576523308923872833/sapiens-a-brief-history-of-humankind-yuval-noah-harari?w=320",
+    "cover": "https://bookwise.com/product/cover/576523308923872846/sapiens-a-brief-history-of-humankind-yuval-noah-harari?w=320",
     "finished": null,
     "rating": null,
     "review": null,
@@ -1273,7 +1363,7 @@
     "id": 3556182,
     "title": "1984",
     "author": "George Orwell",
-    "cover": "https://readwise.io/books/product/cover/576523310648307306/george-orwells-1984-the-graphic-novel-george-orwell?w=320",
+    "cover": "https://bookwise.com/product/cover/576927929687827947/1984-george-orwell-george-orwell-and-george-orwell?w=320",
     "finished": null,
     "rating": null,
     "review": null,
@@ -1283,31 +1373,31 @@
     "id": 3556178,
     "title": "The Great Gatsby",
     "author": "F. Scott Fitzgerald",
-    "cover": "https://bookwise.com/product/cover/576540910436758565/the-great-gatsby-f-scott-fitzgerald?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309604830301/the-great-gatsby-f-scott-fitzgerald?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9789389157413/"
+    "url": "https://readwise.io/books/9780743273565/"
   },
   {
     "id": 3556175,
     "title": "The Catcher in the Rye",
-    "author": "J. D. Salinger",
-    "cover": "https://bookwise.com/product/cover/576963113829127138/the-catcher-in-the-rye-j-d-salinger?w=320",
+    "author": "J D Salinger",
+    "cover": "https://bookwise.com/product/cover/576523309178325910/catcher-in-the-rye-j-d-salinger?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9780316460002/"
+    "url": "https://readwise.io/books/9780316769174/"
   },
   {
     "id": 3556173,
     "title": "The Handmaid's Tale",
     "author": "Margaret Atwood",
-    "cover": "https://bookwise.com/product/cover/576927929687923970/the-handmaids-tale-atwood?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309247047554/the-handmaids-tale-margaret-atwood?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9780547345666/"
+    "url": "https://readwise.io/books/9780385490818/"
   },
   {
     "id": 3556170,
@@ -1323,7 +1413,7 @@
     "id": 3556167,
     "title": "Brave New World",
     "author": "Aldous Huxley",
-    "cover": "https://readwise.io/books/product/cover/576523308922407260/brave-new-world-aldous-huxley?w=320",
+    "cover": "https://bookwise.com/product/cover/577068667424244885/brave-new-world-aldous-huxley?w=320",
     "finished": null,
     "rating": null,
     "review": null,
@@ -1351,13 +1441,13 @@
   },
   {
     "id": 3556159,
-    "title": "The Old Man and the Sea",
+    "title": "Old Man and the Sea",
     "author": "Ernest Hemingway",
-    "cover": "https://readwise.io/books/product/cover/577244589966147977/old-man-and-the-sea-ernest-hemingway?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309546387226/old-man-and-the-sea-ernest-hemingway?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9781476770185/"
+    "url": "https://readwise.io/books/9780684830490/"
   },
   {
     "id": 3556153,
@@ -1371,9 +1461,9 @@
   },
   {
     "id": 3556150,
-    "title": "The Return of the King",
+    "title": "The Return Of The King",
     "author": "J.R.R. Tolkien",
-    "cover": "https://readwise.io/books/product/cover/576927929688530352/the-return-of-the-king-being-the-third-part-of-the-lord-of-the-rings-j-r-r-tolkien?w=320",
+    "cover": "https://bookwise.com/product/cover/576927929688530352/the-return-of-the-king-being-the-third-part-of-the-lord-of-the-rings-j-r-r-tolkien?w=320",
     "finished": null,
     "rating": null,
     "review": null,
@@ -1383,11 +1473,11 @@
     "id": 3556146,
     "title": "The Secret History",
     "author": "Donna Tartt",
-    "cover": "https://bookwise.com/product/cover/579250098006206913/the-secret-history-a-novel-donna-tartt?w=320",
+    "cover": "https://bookwise.com/product/cover/576523310261588438/the-secret-history-donna-tartt?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9780307765697/"
+    "url": "https://readwise.io/books/9781400031702/"
   },
   {
     "id": 3556144,
@@ -1403,51 +1493,51 @@
     "id": 3556141,
     "title": "Atlas Shrugged",
     "author": "Ayn Rand",
-    "cover": "https://bookwise.com/product/cover/579250098799578408/atlas-shrugged-ayn-rand?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309313568614/atlas-shrugged-ayn-rand?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9781101137192/"
+    "url": "https://readwise.io/books/9780452011878/"
   },
   {
     "id": 3556134,
     "title": "The Sun Also Rises",
     "author": "Ernest Hemingway",
-    "cover": "https://readwise.io/books/product/cover/576523309546387249/the-sun-also-rises-the-authorized-edition-ernest-hemingway?w=320",
+    "cover": "https://bookwise.com/product/cover/576540901534451762/the-sun-also-rises-ernest-hemingway?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9780684830513/"
+    "url": "https://readwise.io/books/9780486850610/"
   },
   {
     "id": 3556128,
     "title": "A Little Life",
     "author": "Hanya Yanagihara",
-    "cover": "https://bookwise.com/product/cover/579250098083980481/a-little-life-a-novel-hanya-yanagihara?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309247095994/a-little-life-hanya-yanagihara?w=320",
     "finished": null,
     "rating": 5,
     "review": null,
-    "url": "https://readwise.io/books/9780385539265/"
+    "url": "https://readwise.io/books/9780385539258/"
   },
   {
     "id": 3556123,
     "title": "The Name of the Wind",
     "author": "Patrick Rothfuss",
-    "cover": "https://bookwise.com/product/cover/579250098799588376/the-name-of-the-wind-patrick-rothfuss?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309617960815/name-of-the-wind-patrick-rothfuss?w=320",
     "finished": null,
     "rating": 5,
     "review": null,
-    "url": "https://readwise.io/books/9781101147160/"
+    "url": "https://readwise.io/books/9780756404079/"
   },
   {
     "id": 3556119,
     "title": "The Wise Man's Fear",
     "author": "Patrick Rothfuss",
-    "cover": "https://bookwise.com/product/cover/579250098799927621/the-wise-mans-fear-patrick-rothfuss?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309617961470/wise-mans-fear-patrick-rothfuss?w=320",
     "finished": null,
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9781101486405/"
+    "url": "https://readwise.io/books/9780756404734/"
   },
   {
     "id": 3556114,
@@ -1463,21 +1553,21 @@
     "id": 3556070,
     "title": "Normal People",
     "author": "Sally Rooney",
-    "cover": "https://bookwise.com/product/cover/579250099683263408/normal-people-a-novel-sally-rooney?w=320",
+    "cover": "https://bookwise.com/product/cover/576523310846378914/normal-people-sally-rooney?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9781984822192/"
+    "url": "https://readwise.io/books/9781984822178/"
   },
   {
     "id": 3556067,
     "title": "Educated",
     "author": "Tara Westover",
-    "cover": "https://bookwise.com/product/cover/579250098098031727/educated-a-memoir-tara-westover?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309261147240/educated-a-memoir-tara-westover?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9780399590511/"
+    "url": "https://readwise.io/books/9780399590504/"
   },
   {
     "id": 3556066,
@@ -1490,54 +1580,34 @@
     "url": "https://readwise.io/books/9780593236604/"
   },
   {
-    "id": 3556065,
-    "title": "Unbroken",
-    "author": "Laura Hillenbrand",
-    "cover": "https://bookwise.com/product/cover/579250098378044973/unbroken-a-world-war-ii-story-of-survival-resilience-and-redemption-laura-hillenbrand?w=320",
-    "finished": null,
-    "rating": null,
-    "review": null,
-    "url": "https://readwise.io/books/9780679603757/"
-  },
-  {
-    "id": 3556056,
-    "title": "The Power Broker (Pulitzer Prize Winner)",
-    "author": "Robert A. Caro",
-    "cover": "https://bookwise.com/product/cover/579250098292243681/the-power-broker-pulitzer-prize-winner-robert-moses-and-the-fall-of-new-york-robert-a-caro?w=320",
-    "finished": null,
-    "rating": null,
-    "review": null,
-    "url": "https://readwise.io/books/9780593802465/"
-  },
-  {
     "id": 3556041,
     "title": "Blue Mars",
     "author": "Kim Stanley Robinson",
-    "cover": "https://readwise.io/books/product/cover/576523309454915592/blue-mars-kim-stanley-robinson?w=320",
+    "cover": "https://bookwise.com/product/cover/579267690438058982/blue-mars-kim-stanley-robinson?w=320",
     "finished": null,
     "rating": 5,
     "review": null,
-    "url": "https://readwise.io/books/9780593358856/"
+    "url": "https://readwise.io/books/9780553573350/"
   },
   {
     "id": 3556038,
-    "title": "Rock Me on the Water: 1974—The Year Los Angeles Transformed Movies, Music, Television and Politics",
+    "title": "Rock Me on the Water",
     "author": "Ronald Brownstein",
-    "cover": "https://readwise.io/books/product/cover/576523308924455960/rock-me-on-the-water-1974-the-year-los-angeles-transformed-movies-music-television-and-politics-ronald-brownstein?w=320",
+    "cover": "https://bookwise.com/product/cover/576523308924455953/rock-me-on-the-water-1974-the-year-los-angeles-transformed-movies-music-television-and-politics-ronald-brownstein?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9780062899224/"
+    "url": "https://readwise.io/books/9780062899217/"
   },
   {
     "id": 3556036,
     "title": "Four Hundred Souls",
-    "author": "Keisha N. Blain Ibram X. Kendi",
-    "cover": "https://bookwise.com/product/cover/579250098291575270/four-hundred-souls-a-community-history-of-african-america-1619-2019?w=320",
+    "author": "Keisha N Blain Ibram X Kendi",
+    "cover": "https://bookwise.com/product/cover/576523309454690783/four-hundred-souls-a-community-history-of-african-america-1619-2019-ibram-x-kendi-and-keisha-n-blain?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9780593134054/"
+    "url": "https://readwise.io/books/9780593134047/"
   },
   {
     "id": 3556016,
@@ -1561,53 +1631,53 @@
   },
   {
     "id": 3555804,
-    "title": "The Beatles Anthology",
+    "title": "The Beatles Anthology: (Beatles Gifts, The Beatles Merchandise, Beatles Memorabilia)",
     "author": "The Beatles",
-    "cover": "https://covers.openlibrary.org/b/id/2356601-M.jpg",
+    "cover": "https://bookwise.com/product/cover/579144545394001566/none-none?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": null
+    "url": "https://readwise.io/books/9780811826846/"
   },
   {
     "id": 3555801,
     "title": "Thinking, Fast and Slow",
     "author": "Daniel Kahneman",
-    "cover": "https://bookwise.com/product/cover/577033483686814152/thinking-fast-and-slow-daniel-kahneman?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309235832367/thinking-fast-and-slow-daniel-kahneman?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9781429969352/"
+    "url": "https://readwise.io/books/9780374275631/"
   },
   {
     "id": 3555739,
     "title": "Fight Club",
     "author": "Chuck Palahniuk",
-    "cover": "https://readwise.io/books/product/cover/576523309254596500/fight-club-chuck-palahniuk?w=320",
+    "cover": "https://bookwise.com/product/cover/577068667022000027/fight-club-a-novel-chuck-palahniuk?w=320",
     "finished": null,
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9780393039764/"
+    "url": "https://readwise.io/books/9780393066395/"
   },
   {
     "id": 3555738,
     "title": "Lord of the Flies",
     "author": "William Golding",
-    "cover": "https://bookwise.com/product/cover/579250098799599320/lord-of-the-flies-william-golding?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309001840070/lord-of-the-flies-penguin-great-books-of-the-20th-century-william-golding?w=320",
     "finished": null,
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9781101158104/"
+    "url": "https://readwise.io/books/9780140283334/"
   },
   {
     "id": 3555737,
     "title": "A Briefer History of Time",
-    "author": "Stephen W. Hawking",
-    "cover": "https://readwise.io/books/product/cover/576523309414942201/a-briefer-history-of-time-the-science-classic-made-more-accessible-lucy-hawking-and-leonard-mlodinow?w=320",
+    "author": "Leonard Mlodinow Stephen Hawking",
+    "cover": "https://bookwise.com/product/cover/576523309415361098/a-briefer-history-of-time-a-special-edition-of-the-science-classic-lucy-hawking-and-leonard-mlodinow?w=320",
     "finished": null,
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9780553385465/"
+    "url": "https://readwise.io/books/9780553804362/"
   },
   {
     "id": 3555736,
@@ -1621,9 +1691,9 @@
   },
   {
     "id": 3555735,
-    "title": "Hamlet",
+    "title": "Hamlet (Annotated by Henry N. Hudson with an Introduction by Charles Harold Herford)",
     "author": "William Shakespeare",
-    "cover": "https://readwise.io/books/product/cover/576523309605033859/hamlet-william-shakespeare?w=320",
+    "cover": "https://bookwise.com/product/cover/576540902468553307/hamlet-annotated-by-henry-n-hudson-with-an-introduction-by-charles-harold-herford-william-shakespeare?w=320",
     "finished": null,
     "rating": 3,
     "review": null,
@@ -1633,27 +1703,27 @@
     "id": 3555731,
     "title": "To Kill a Mockingbird",
     "author": "Harper Lee",
-    "cover": "https://bookwise.com/product/cover/576927929202946987/to-kill-a-mockingbird-harper-lee?w=320",
+    "cover": "https://bookwise.com/product/cover/576523308922492203/to-kill-a-mockingbird-harper-lee?w=320",
     "finished": null,
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9780062368683/"
+    "url": "https://readwise.io/books/9780060935467/"
   },
   {
     "id": 3555726,
-    "title": "The Hunger Games",
+    "title": "The Hunger Games (Hunger Games, Book One)",
     "author": "Suzanne Collins",
-    "cover": "https://readwise.io/books/product/cover/576523327074538851/the-hunger-games-suzanne-collins?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309300580217/hunger-games-hunger-games-book-one-volume-1-suzanne-collins?w=320",
     "finished": null,
     "rating": 3,
     "review": null,
-    "url": "https://readwise.io/books/9798212982115/"
+    "url": "https://readwise.io/books/9780439023481/"
   },
   {
     "id": 3555722,
     "title": "The Autobiography of Malcolm X",
     "author": "Malcolm X",
-    "cover": "https://covers.openlibrary.org/b/id/14875135-M.jpg",
+    "cover": "https://bookwise.com/product/cover/579250098800409021/the-autobiography-of-malcolm-x-malcolm-x?w=320",
     "finished": null,
     "rating": 5,
     "review": null,
@@ -1663,17 +1733,17 @@
     "id": 3555719,
     "title": "Steve Jobs",
     "author": "Walter Isaacson",
-    "cover": "https://bookwise.com/product/cover/577209405568937513/steve-jobs-walter-isaacson-and-walter-isaacson?w=320",
+    "cover": "https://bookwise.com/product/cover/576523310313205275/steve-jobs-walter-isaacson?w=320",
     "finished": null,
     "rating": null,
     "review": null,
-    "url": "https://readwise.io/books/9781451648553/"
+    "url": "https://readwise.io/books/9781451648539/"
   },
   {
     "id": 3555714,
-    "title": "Surely You're Joking, Mr. Feynman!: Adventures of a Curious Character",
-    "author": "Richard Feynman",
-    "cover": "https://readwise.io/books/product/cover/576523309254912364/surely-youre-joking-mr-feynman-adventures-of-a-curious-character-richard-p-feynman?w=320",
+    "title": "\"Surely You're Joking, Mr. Feynman!\"",
+    "author": "Richard P Feynman",
+    "cover": "https://bookwise.com/product/cover/576540901440941009/surely-youre-joking-mr-feynman-adventures-of-a-curious-character-richard-p-feynman?w=320",
     "finished": null,
     "rating": 4,
     "review": null,
@@ -1682,28 +1752,28 @@
   {
     "id": 3555710,
     "title": "Scar Tissue",
-    "author": "Larry Sloman Anthony Kiedis",
-    "cover": "https://bookwise.com/product/cover/576963114914048905/scar-tissue-anthony-kiedis-and-larry-sloman?w=320",
+    "author": "Anthony Kiedis",
+    "cover": "https://bookwise.com/product/cover/576523310262864191/scar-tissue-anthony-kiedis?w=320",
     "finished": null,
     "rating": 5,
     "review": null,
-    "url": "https://readwise.io/books/9781401381769/"
+    "url": "https://readwise.io/books/9781401307455/"
   },
   {
     "id": 3555705,
     "title": "No One Here Gets Out Alive",
     "author": "Danny Sugerman Jerry Hopkins",
-    "cover": "https://bookwise.com/product/cover/576892746307204271/no-one-here-gets-out-alive-jerry-hopkins-and-danny-sugerman?w=320",
+    "cover": "https://bookwise.com/product/cover/576523309308254066/no-one-here-gets-out-alive-jerry-hopkins-and-danny-sugerman?w=320",
     "finished": null,
     "rating": 3,
     "review": null,
-    "url": "https://readwise.io/books/9781538714799/"
+    "url": "https://readwise.io/books/9780446697330/"
   },
   {
     "id": 3555689,
     "title": "The Stranger",
     "author": "Albert Camus",
-    "cover": "https://readwise.io/books/product/cover/576523309541276937/the-stranger-albert-camus?w=320",
+    "cover": "https://bookwise.com/product/cover/579250098006268877/the-stranger-albert-camus?w=320",
     "finished": null,
     "rating": 4,
     "review": null,
@@ -1711,9 +1781,9 @@
   },
   {
     "id": 3555679,
-    "title": "Ender’s Game",
+    "title": "Ender's Game",
     "author": "Orson Scott Card",
-    "cover": "https://readwise.io/books/product/cover/576523310112329765/enders-game-orson-scott-card?w=320",
+    "cover": "https://bookwise.com/product/cover/579144545394725422/ender-s-game-orson-scott-card?w=320",
     "finished": null,
     "rating": 5,
     "review": null,
@@ -1733,11 +1803,11 @@
     "id": 3555660,
     "title": "The Giver",
     "author": "Lois Lowry",
-    "cover": "https://readwise.io/books/product/cover/576523309467916524/the-giver-lois-lowry?w=320",
+    "cover": "https://bookwise.com/product/cover/576927929687924205/the-giver-a-newbery-award-winner-lois-lowry?w=320",
     "finished": null,
     "rating": 3,
     "review": null,
-    "url": "https://readwise.io/books/9780606359788/"
+    "url": "https://readwise.io/books/9780547345901/"
   },
   {
     "id": 3555657,
@@ -1753,11 +1823,11 @@
     "id": 3555651,
     "title": "Fahrenheit 451",
     "author": "Ray Bradbury",
-    "cover": "https://readwise.io/books/product/cover/576523310313230055/fahrenheit-451-ray-bradbury?w=320",
+    "cover": "https://bookwise.com/product/cover/577209405556431637/fahrenheit-451-a-novel-ray-bradbury?w=320",
     "finished": null,
     "rating": 4,
     "review": null,
-    "url": "https://readwise.io/books/9781451673319/"
+    "url": "https://readwise.io/books/9781439142677/"
   },
   {
     "id": 3555648,
@@ -1768,16 +1838,6 @@
     "rating": 4,
     "review": null,
     "url": "https://readwise.io/books/9780142000663/"
-  },
-  {
-    "id": 3555390,
-    "title": "The New Encyclopedia of Modern Bodybuilding",
-    "author": "Bill Dobbins Arnold Schwarzenegger",
-    "cover": "https://bookwise.com/product/cover/577209405568986091/the-new-encyclopedia-of-modern-bodybuilding-the-bible-of-bodybuilding-fully-updated-and-revis-arnold-schwarzenegger-and-bill-dobbins?w=320",
-    "finished": null,
-    "rating": 3,
-    "review": null,
-    "url": "https://readwise.io/books/9781451697131/"
   },
   {
     "id": 3547251,
