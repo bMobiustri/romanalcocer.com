@@ -1,0 +1,317 @@
+---
+import Base from '../layouts/Base.astro';
+import shelf from '../data/want-to-read.json';
+import notesFile from '../data/want-to-read-notes.json';
+
+type Shelf = { id: number; title: string; subtitle: string | null; author: string; cover: string; url: string | null; pages: number | null; added: string | null };
+type Note = { title?: string; subtitle?: string; author?: string; year?: number; genres?: string[]; fiction?: boolean; language?: string; blurb?: string; pages?: number; duplicateOf?: number };
+const notes = notesFile as unknown as Record<string, Note>;
+const onShelf = new Set((shelf as Shelf[]).map((b) => b.id));
+
+const books = (shelf as Shelf[])
+  .filter((b) => { const d = notes[b.id]?.duplicateOf; return !d || !onShelf.has(d); })
+  .map((b) => {
+    const n = notes[notes[b.id]?.duplicateOf ?? b.id] ?? {};
+    return {
+      t: n.title ?? b.title, s: n.subtitle ?? b.subtitle ?? '', a: n.author ?? b.author, c: b.cover, u: b.url,
+      p: b.pages ?? n.pages ?? null, pe: !b.pages && !!n.pages, d: b.added ?? '',
+      y: n.year ?? null, g: n.genres ?? [], f: n.fiction ?? null, l: n.language ?? null, h: n.blurb ?? '',
+    };
+  })
+  .sort((a, b) => b.d.localeCompare(a.d));
+const json = JSON.stringify(books).replace(/</g, '\\u003c');
+---
+<Base title="Want to read" description="Books I want to read, searchable by genre, year, length and more.">
+  <h1>Want to read</h1>
+  <p class="meta">
+    {books.length} books on my list, synced from my Readwise library.
+    The ones I've finished are on the <a href="/books">books page</a>.
+  </p>
+  <noscript><p>Search and filters need JavaScript.</p><ul>{books.map((b) => <li>{b.t} — {b.a}</li>)}</ul></noscript>
+
+  <div class="wtr" id="wtr" hidden>
+    <div class="top">
+      <div>
+        <label class="sr" for="q">Search books</label>
+        <input id="q" type="search" placeholder="Title, author, theme…" autocomplete="off" />
+        <p class="meta tip">Use "quotes" for a phrase and -word to leave something out.</p>
+      </div>
+      <div id="eras" role="group" aria-label="Filter by when a book was first published. Drag across bars for a range."></div>
+    </div>
+    <div class="cols">
+      <div id="panel" role="group" aria-label="Filters">
+        <section><div class="seg" id="kind"><button data-v="">All</button><button data-v="1">Fiction</button><button data-v="0">Nonfiction</button></div></section>
+        <section class="long"><h2>Genre <span class="seg" id="mode"><button data-v="any">Any</button><button data-v="all">All</button></span></h2><div id="f-g"></div></section>
+        <section><h2>First published</h2><div class="yrs"><input id="y1" inputmode="numeric" placeholder="From" aria-label="From year" /><span>to</span><input id="y2" inputmode="numeric" placeholder="To" aria-label="To year" /></div></section>
+        <section><h2>Length</h2><div id="f-n"></div></section>
+        <section><h2>Original language</h2><div id="f-l"></div></section>
+        <section><h2>Author</h2><div id="f-a"></div></section>
+        <section><h2>Added</h2><div id="f-m"></div></section>
+        <button class="btn" id="done"></button>
+      </div>
+      <div>
+        <div class="bar">
+          <strong id="cnt" aria-live="polite"></strong>
+          <button class="btn" id="open" aria-expanded="false" aria-controls="panel">Filters</button>
+          <button class="btn" id="rand">Pick one</button>
+          <label class="sr" for="sort">Sort</label>
+          <select id="sort"><option value="d">Recently added</option><option value="t">Title</option><option value="a">Author</option><option value="y">Newest first</option><option value="-y">Oldest first</option><option value="p">Shortest</option><option value="-p">Longest</option></select>
+          <div class="seg" id="view"><button data-v="grid">Gallery</button><button data-v="list">List</button></div>
+        </div>
+        <div id="pills"></div>
+        <div id="out"></div>
+        <p id="none" hidden>Nothing here matches all of that. Remove a filter to widen the search.</p>
+        <p class="meta note">Years are original publication dates. Genres, years, descriptions and lengths marked “about” were filled in with help from Claude, so expect the odd miss.</p>
+      </div>
+    </div>
+  </div>
+  <dialog id="dlg" class="wtr" aria-label="Book details"><button id="x" aria-label="Close">×</button><div id="dt"></div></dialog>
+  <script type="application/json" id="data" is:inline set:html={json} />
+</Base>
+
+<style is:global>
+  .wtr[hidden], .wtr [hidden] { display: none !important; }
+  .wtr button, .wtr input, .wtr select { font: inherit; color: inherit; }
+  .wtr button { cursor: pointer; }
+  .wtr :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+  .wtr .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  /* wider than the text column */
+  div.wtr { width: min(68rem, 100vw - 3rem); margin-left: 50%; transform: translateX(-50%); font-size: 0.9rem; }
+  @media (max-width: 43rem) { div.wtr { width: auto; margin-left: 0; transform: none; } }
+  .wtr input, .wtr select { width: 100%; height: 2.4rem; border: 1px solid var(--muted); border-radius: 4px; background: var(--bg); padding: 0 0.6rem; }
+  .wtr .top { display: grid; grid-template-columns: 1fr 1.3fr; gap: 1rem 2.5rem; align-items: end; border-bottom: 1px solid var(--rule); margin-bottom: 1.4rem; }
+  .wtr #q { font-size: 1rem; height: 2.8rem; }
+  .wtr .tip { margin: 0.4rem 0 1rem; font-size: 0.8rem; }
+  .wtr #eras { display: flex; gap: 3px; height: 7.5rem; user-select: none; touch-action: pan-y; }
+  .wtr #eras button { flex: 1; min-width: 0; border: 0; background: none; padding: 0; display: flex; flex-direction: column; justify-content: flex-end; font-size: 0.72rem; color: var(--muted); }
+  .wtr #eras b { font-weight: 400; text-align: center; }
+  .wtr #eras i { display: block; min-height: 2px; background: var(--muted); opacity: 0.35; }
+  .wtr #eras .on i { background: var(--accent); opacity: 1; }
+  .wtr #eras .on { color: var(--fg); }
+  .wtr #eras button:hover i { opacity: 0.75; }
+  .wtr #eras span { text-align: center; white-space: nowrap; padding: 0.2rem 0 0.5rem; }
+  .wtr .cols { display: grid; grid-template-columns: 14.5rem minmax(0, 1fr); gap: 2.2rem; align-items: start; }
+  .wtr #panel section { border-top: 1px solid var(--rule); padding: 0.8rem 0; }
+  .wtr #panel section:first-child { border: 0; padding-top: 0; }
+  .wtr #panel h2 { font-size: 0.95rem; margin: 0 0 0.4rem; display: flex; justify-content: space-between; align-items: center; }
+  .wtr #panel h3 { font-size: 0.8rem; font-weight: 400; color: var(--muted); margin: 0.5rem 0 0.1rem; }
+  .wtr .seg { display: inline-flex; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; }
+  .wtr .seg button { font-size: 0.85rem; padding: 0 0.7rem; min-height: 2.2rem; border: 0; background: none; color: var(--muted); }
+  .wtr .seg [aria-pressed='true'] { background: var(--fg); color: var(--bg); }
+  .wtr #panel h2 .seg button { min-height: 1.6rem; font-size: 0.78rem; }
+  .wtr #kind { display: flex; } .wtr #kind button { flex: 1 0 auto; }
+  .wtr .fac { display: flex; break-inside: avoid; }
+  .wtr .fac button { border: 0; background: none; border-radius: 3px; min-height: 1.75rem; }
+  .wtr .fac button:hover { background: var(--rule); }
+  .wtr .fac .in { flex: 1; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; text-align: left; padding: 0 0.4rem; margin-left: -0.4rem; }
+  .wtr .fac small { color: var(--muted); font-variant-numeric: tabular-nums; }
+  .wtr .fac .ex { width: 1.8rem; color: var(--muted); }
+  .wtr .fac.y .in { background: var(--accent); color: var(--bg); } .wtr .fac.y small { color: inherit; }
+  .wtr .fac.n .in span { text-decoration: line-through; } .wtr .fac.n .ex { background: var(--fg); color: var(--bg); }
+  .wtr .fac.z { opacity: 0.5; }
+  .wtr .yrs { display: grid; grid-template-columns: 1fr auto 1fr; gap: 0.5rem; align-items: center; }
+  .wtr .more, .wtr .au, .wtr #pills .clr { border: 0; background: none; padding: 0.3rem 0; color: var(--accent); text-decoration: underline; text-underline-offset: 2px; text-align: left; }
+  .wtr .bar { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; margin-bottom: 0.7rem; }
+  .wtr .bar strong { font-size: 1.1rem; font-weight: 600; margin-right: auto; }
+  .wtr .bar select { width: auto; }
+  .wtr .btn { min-height: 2.4rem; border: 1px solid var(--muted); border-radius: 4px; background: var(--bg); padding: 0 0.8rem; }
+  .wtr #open, .wtr #done { display: none; }
+  .wtr #pills { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.9rem; }
+  .wtr #pills button:not(.clr) { border: 0; border-radius: 3px; background: var(--rule); padding: 0.25rem 0.6rem; }
+  .wtr #pills .clr { margin-left: 0.4rem; }
+  .wtr #out.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(7rem, 1fr)); gap: 1.4rem 1rem; align-items: start; }
+  .wtr .bk { display: block; width: 100%; border: 0; background: none; padding: 0; text-align: left; line-height: 1.3; }
+  .wtr .bk b { display: block; font-weight: 600; margin-top: 0.5rem; }
+  .wtr .bk em { display: block; font-style: normal; font-size: 0.82rem; color: var(--muted); }
+  .wtr .cv { display: flex; align-items: center; justify-content: center; aspect-ratio: 2 / 3; background: var(--rule); border-radius: 3px; overflow: hidden; box-shadow: 0 1px 2px rgba(0, 0, 0, 0.12); color: var(--muted); font-size: 0.8rem; line-height: 1.25; text-align: center; }
+  .wtr .cv img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .wtr .cv span { padding: 0.5rem; }
+  .wtr .bk:hover b { color: var(--accent); }
+  .wtr #out.list .bk { display: grid; grid-template-columns: 2rem minmax(0, 1.4fr) minmax(0, 1fr) 4rem 4rem; gap: 0.2rem 1rem; align-items: center; padding: 0.5rem 0; border-top: 1px solid var(--rule); }
+  .wtr #out.list b { margin: 0; } .wtr #out.list .cv span { display: none; }
+  .wtr .n { text-align: right; color: var(--muted); font-variant-numeric: tabular-nums; }
+  .wtr .note { border-top: 1px solid var(--rule); margin-top: 2rem; padding-top: 1rem; font-size: 0.8rem; }
+  dialog.wtr { border: 1px solid var(--rule); border-radius: 6px; padding: 0; width: min(38rem, 100vw - 2rem); max-height: 88vh; background: var(--bg); color: var(--fg); font-size: 0.92rem; }
+  dialog.wtr::backdrop { background: rgba(0, 0, 0, 0.6); }
+  .wtr #dt { display: grid; grid-template-columns: 10rem minmax(0, 1fr); gap: 1.4rem; padding: 1.4rem; }
+  .wtr #dt h2 { margin: 0 2rem 0.2rem 0; } .wtr #dt p { margin: 0 0 0.7rem; }
+  .wtr #dt .tg { display: flex; flex-wrap: wrap; gap: 0.35rem; margin-bottom: 0.8rem; }
+  .wtr #dt .tg button { border: 0; border-radius: 3px; background: var(--rule); padding: 0.25rem 0.6rem; }
+  .wtr dl { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 0.2rem 1rem; margin: 0 0 0.9rem; } .wtr dt { color: var(--muted); } .wtr dd { margin: 0; }
+  .wtr #x { position: absolute; right: 0.5rem; top: 0.5rem; width: 2.4rem; height: 2.4rem; border: 0; background: none; font-size: 1.4rem; }
+  @media (max-width: 860px) {
+    .wtr .top, .wtr .cols { grid-template-columns: minmax(0, 1fr); gap: 0; }
+    .wtr #open { display: inline-block; }
+    .wtr #panel:not(.show) { display: none; }
+    .wtr .fac button { min-height: 2.4rem; } .wtr .fac .ex { width: 2.4rem; }
+    .wtr #done { display: block; position: sticky; bottom: 0.7rem; width: 100%; margin-bottom: 1rem; background: var(--fg); color: var(--bg); }
+    .wtr #out.grid { grid-template-columns: repeat(auto-fill, minmax(5.6rem, 1fr)); }
+    .wtr #out.list .bk { grid-template-columns: 2rem minmax(0, 1fr) auto; } .wtr .gs, .wtr .pg { display: none !important; }
+    .wtr #dt { grid-template-columns: 5.5rem minmax(0, 1fr); gap: 1rem; padding: 1rem; }
+  }
+</style>
+
+<script>
+  // @ts-nocheck
+  const $ = (i) => document.getElementById(i);
+  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
+  const norm = (s) => String(s).normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[’‘]/g, "'").replace(/[“”]/g, '"').toLowerCase();
+  const FICTION = ['Literary fiction', 'Science fiction', 'Fantasy', 'Historical fiction', 'Mystery & thriller', 'Classics', 'Myth & epic', 'Poetry', 'Comics'];
+  const ERA = [['Pre-1800', -9999, 1799, '<18c'], ['1800s', 1800, 1899, '19c'], ['1900–49', 1900, 1949, '<50'], ['50s', 1950, 1959], ['60s', 1960, 1969], ['70s', 1970, 1979], ['80s', 1980, 1989], ['90s', 1990, 1999], ['00s', 2000, 2009], ['10s', 2010, 2019], ['20s', 2020, 9999]];
+  const LEN = [['Under 150 pages', 149], ['150–249', 249], ['250–349', 349], ['350–499', 499], ['500–799', 799], ['800 and up', Infinity]];
+  const MON = 'January February March April May June July August September October November December'.split(' ');
+  const year = (y) => (y == null ? 'Unknown' : y < 0 ? -y + ' BC' : y < 1000 ? 'AD ' + y : String(y));
+
+  const B = JSON.parse($('data').textContent).map((b, i) => {
+    b.i = i;
+    b.as = b.a.split(', ').filter(Boolean);
+    b.x = norm([b.t, b.s, b.a, b.h, b.g.join(' '), b.l, b.y, b.f === true ? 'fiction' : b.f === false ? 'nonfiction' : ''].join(' \n '));
+    return b;
+  });
+  const FAC = {
+    g: (b) => (b.g.length ? b.g : ['Not sorted yet']),
+    n: (b) => [b.p ? LEN.find((l) => b.p <= l[1])[0] : 'Unknown length'],
+    l: (b) => [b.l || 'Unknown'],
+    a: (b) => b.as,
+    m: (b) => [b.d ? MON[+b.d.slice(5, 7) - 1] + ' ' + b.d.slice(0, 4) : 'Unknown'],
+  };
+
+  // --- state, mirrored in the URL so a filtered view can be linked to ---
+  const blank = () => ({ q: '', k: '', mode: 'any', y1: null, y2: null, sel: {} }); // sel: { 'g|History': 1 (include) | -1 (exclude) }
+  const S = { ...blank(), sort: 'd', view: 'grid' };
+  try { if (localStorage.getItem('wtr-view') === 'list') S.view = 'list'; } catch {}
+  {
+    const u = new URLSearchParams(location.search), num = (v) => (/^-?\d{1,4}$/.test(v ?? '') ? +v : null);
+    S.q = u.get('q') || ''; S.k = ['0', '1'].includes(u.get('fiction')) ? u.get('fiction') : ''; if (u.get('match') === 'all') S.mode = 'all';
+    S.y1 = num(u.get('from')); S.y2 = num(u.get('to'));
+    if ([...$('sort').options].some((o) => o.value === u.get('sort'))) S.sort = u.get('sort');
+    for (const v of u.getAll('is')) if (FAC[v[0]] && v[1] === '|') S.sel[v] = 1;
+    for (const v of u.getAll('not')) if (FAC[v[0]] && v[1] === '|') S.sel[v] = -1;
+  }
+  function save() {
+    const u = new URLSearchParams();
+    if (S.q) u.set('q', S.q); if (S.k) u.set('fiction', S.k); if (S.mode === 'all') u.set('match', 'all');
+    if (S.y1 != null) u.set('from', S.y1); if (S.y2 != null) u.set('to', S.y2); if (S.sort !== 'd') u.set('sort', S.sort);
+    for (const k in S.sel) u.append(S.sel[k] > 0 ? 'is' : 'not', k);
+    history.replaceState(null, '', location.pathname + (u.size ? '?' + u : ''));
+    try { localStorage.setItem('wtr-view', S.view); } catch {}
+  }
+
+  // --- filtering ---
+  function terms() {
+    const out = [];
+    norm(S.q).replace(/(-?)"([^"]+)"?|(\S+)/g, (_, neg, phrase, word) => {
+      if (phrase) out.push([!neg, phrase]);
+      else if (word[0] === '-' && word.length > 1) out.push([false, word.slice(1)]);
+      else if (word !== '-' && word !== '"') out.push([true, word]);
+    });
+    return out;
+  }
+  // skip = the facet being counted, so its own choices don't zero out its siblings
+  function pass(b, Q, skip) {
+    if (!Q.every(([want, w]) => b.x.includes(w) === want)) return false;
+    if (S.k !== '' && b.f !== (S.k === '1')) return false;
+    if (skip !== 'y' && (S.y1 != null || S.y2 != null) && (b.y == null || b.y < (S.y1 ?? -1e5) || b.y > (S.y2 ?? 1e5))) return false;
+    for (const f in FAC) {
+      const keys = Object.keys(S.sel).filter((k) => k.startsWith(f + '|'));
+      if (!keys.length) continue;
+      const v = FAC[f](b), all = f === 'g' && S.mode === 'all';
+      const inc = keys.filter((k) => S.sel[k] > 0).map((k) => k.slice(2));
+      if (keys.some((k) => S.sel[k] < 0 && v.includes(k.slice(2)))) return false;
+      if (inc.length && (skip !== f || all) && !(all ? inc.every((e) => v.includes(e)) : inc.some((e) => v.includes(e)))) return false;
+    }
+    return true;
+  }
+
+  // --- rendering ---
+  const tally = (f, list = B) => { const c = {}; for (const b of list) for (const v of FAC[f](b)) c[v] = (c[v] || 0) + 1; return c; };
+  const names = (f) => { const c = tally(f); return Object.keys(c).sort((a, b) => c[b] - c[a] || a.localeCompare(b)); };
+  function facet(f, Q, list) {
+    const c = tally(f, B.filter((b) => pass(b, Q, f)));
+    return list.map((v) => {
+      const k = f + '|' + v, s = S.sel[k] || 0;
+      return `<div class="fac ${s > 0 ? 'y' : s < 0 ? 'n' : c[v] ? '' : 'z'}"><button class="in" data-k="${esc(k)}" aria-pressed="${s > 0}"><span>${esc(v)}</span><small>${c[v] || 0}</small></button><button class="ex" data-n="${esc(k)}" aria-pressed="${s < 0}" aria-label="Exclude ${esc(v)}" title="Exclude">−</button></div>`;
+    }).join('');
+  }
+  const cover = (b) => `<span class="cv">${/^https:\/\//.test(b.c) ? `<img src="${esc(b.c)}" alt="" loading="lazy">` : `<span>${esc(b.t)}</span>`}</span>`;
+  let allAuthors = false, shown = [];
+  function render() {
+    const Q = terms(), act = document.activeElement, attr = ['k', 'n', 'e'].find((a) => act?.dataset?.[a]), was = attr && act.dataset[attr];
+    const gs = names('g');
+    $('f-g').innerHTML = '<h3>Fiction</h3>' + facet('g', Q, gs.filter((g) => FICTION.includes(g))) + '<h3>Nonfiction</h3>' + facet('g', Q, gs.filter((g) => !FICTION.includes(g)));
+    const lens = names('n'); $('f-n').innerHTML = facet('n', Q, [...LEN.map((l) => l[0]), 'Unknown length'].filter((v) => lens.includes(v)));
+    $('f-l').innerHTML = facet('l', Q, names('l'));
+    const ac = tally('a'), many = names('a').filter((v) => ac[v] > 1), picked = names('a').filter((v) => S.sel['a|' + v] && !many.includes(v)), n0 = picked.length + 8, list = [...picked, ...many];
+    $('f-a').innerHTML = facet('a', Q, allAuthors ? list : list.slice(0, n0)) + (list.length > n0 ? `<button class="more">${allAuthors ? 'Show fewer' : `Show all ${list.length} with two or more`}</button>` : '');
+    $('f-m').innerHTML = facet('m', Q, [...new Set([...B].sort((a, b) => b.d.localeCompare(a.d)).map((b) => FAC.m(b)[0]))]);
+
+    const pool = B.filter((b) => pass(b, Q, 'y')), counts = ERA.map((e) => pool.filter((b) => b.y != null && b.y >= e[1] && b.y <= e[2]).length), max = Math.max(1, ...counts), ranged = S.y1 != null || S.y2 != null;
+    $('eras').innerHTML = ERA.map((e, i) => {
+      const on = e[1] <= (S.y2 ?? 1e5) && e[2] >= (S.y1 ?? -1e5);
+      return `<button data-e="${i}" class="${on ? 'on' : ''}" aria-pressed="${on && ranged}" aria-label="${e[0]}: ${counts[i]} books"><b>${counts[i]}</b><i style="height:${(counts[i] / max) * 60}%"></i><span>${innerWidth < 700 && e[3] ? esc(e[3]) : e[0]}</span></button>`;
+    }).join('');
+    for (const [id, v] of [['kind', S.k], ['mode', S.mode], ['view', S.view]]) for (const b of $(id).children) b.setAttribute('aria-pressed', String(b.dataset.v === v));
+    if (act !== $('q')) $('q').value = S.q;
+    if (act !== $('y1')) $('y1').value = S.y1 ?? '';
+    if (act !== $('y2')) $('y2').value = S.y2 ?? '';
+    $('sort').value = S.sort;
+
+    const by = S.sort.replace('-', ''), dir = S.sort[0] === '-' ? -1 : 1;
+    const ttl = (b) => norm(b.t).replace(/^(the|an?) |^\W+/, ''), sur = (b) => norm((b.as[0] || '~').split(' ').pop());
+    shown = B.filter((b) => pass(b, Q)).sort((a, b) =>
+      by === 't' ? ttl(a).localeCompare(ttl(b))
+      : by === 'a' ? sur(a).localeCompare(sur(b)) || a.y - b.y
+      : by === 'y' ? (a.y == null) - (b.y == null) || dir * (b.y - a.y)
+      : by === 'p' ? !a.p - !b.p || dir * (a.p - b.p)
+      : a.i - b.i);
+    $('cnt').textContent = shown.length === B.length ? `${B.length} books` : `${shown.length} of ${B.length} books`;
+    $('done').textContent = `Show ${shown.length} books`; $('rand').disabled = !shown.length; $('none').hidden = !!shown.length;
+
+    const p = [];
+    if (S.q) p.push(['q', `“${S.q}”`]);
+    if (S.k) p.push(['k', S.k === '1' ? 'Fiction' : 'Nonfiction']);
+    if (ranged) p.push(['y', S.y1 == null ? 'Up to ' + year(S.y2) : S.y2 == null ? 'From ' + year(S.y1) : year(S.y1) + ' to ' + year(S.y2)]);
+    for (const k in S.sel) p.push([k, (S.sel[k] < 0 ? 'Not ' : '') + k.slice(2)]);
+    $('pills').innerHTML = p.map(([k, v]) => `<button data-p="${esc(k)}" aria-label="Remove ${esc(v)}">${esc(v)} ×</button>`).join('') + (p.length ? '<button class="clr" data-p="*">Clear all</button>' : '');
+    $('open').textContent = p.length ? `Filters (${p.length})` : 'Filters';
+
+    $('out').className = S.view;
+    $('out').innerHTML = shown.map((b) => S.view === 'grid'
+      ? `<button class="bk" data-i="${b.i}">${cover(b)}<b>${esc(b.t)}</b><em>${esc(b.as[0])}${b.as.length > 1 ? ' and others' : ''}${b.y != null ? ', ' + year(b.y) : ''}</em></button>`
+      : `<button class="bk" data-i="${b.i}">${cover(b)}<span><b>${esc(b.t)}</b><em>${esc(b.a)}</em></span><em class="gs">${esc(b.g.join(', '))}</em><span class="n">${b.y != null ? year(b.y) : ''}</span><span class="n pg">${b.p ? b.p + ' pp' : ''}</span></button>`).join('');
+    if (attr) [...document.querySelectorAll(`[data-${attr}]`)].find((e) => e.dataset[attr] === was)?.focus({ preventScroll: true });
+    save();
+  }
+  function show(b) {
+    const facts = [['First published', year(b.y)], ['Length', b.p ? (b.pe ? 'about ' : '') + b.p.toLocaleString() + ' pages' : ''], ['Language', b.l && b.l !== 'English' ? 'Written in ' + b.l : ''], ['Added', b.d ? new Date(b.d + 'T12:00').toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' }) : '']];
+    $('dt').innerHTML = `<div>${cover(b)}</div><div><h2>${esc(b.t)}</h2>${b.s ? `<p class="meta">${esc(b.s)}</p>` : ''}<p>${b.as.map((a) => `<button class="au" data-go="${esc('a|' + a)}">${esc(a)}</button>`).join(', ')}</p>${b.h ? `<p>${esc(b.h)}</p>` : ''}<div class="tg">${b.g.map((g) => `<button data-go="${esc('g|' + g)}">${esc(g)}</button>`).join('')}</div><dl>${facts.filter((f) => f[1]).map((f) => `<dt>${f[0]}</dt><dd>${esc(f[1])}</dd>`).join('')}</dl>${/^https:\/\//.test(b.u || '') ? `<a href="${esc(b.u)}">View on Readwise</a>` : ''}</div>`;
+    $('dlg').showModal(); $('dlg').scrollTop = 0;
+  }
+
+  // --- events ---
+  const set = (k, v) => { if (S.sel[k] === v) delete S.sel[k]; else S.sel[k] = v; render(); };
+  $('panel').onclick = (e) => { const b = e.target.closest('button'); if (!b) return; if (b.dataset.k) set(b.dataset.k, 1); else if (b.dataset.n) set(b.dataset.n, -1); else if (b.className === 'more') { allAuthors = !allAuthors; render(); } };
+  for (const [id, key] of [['kind', 'k'], ['mode', 'mode'], ['view', 'view']]) $(id).onclick = (e) => { const v = e.target.dataset.v; if (v != null) { S[key] = v; render(); } };
+  $('sort').onchange = (e) => { S.sort = e.target.value; render(); };
+  let timer; const later = () => { clearTimeout(timer); timer = setTimeout(render, 180); };
+  $('q').oninput = (e) => { S.q = e.target.value.trim(); later(); };
+  for (const k of ['y1', 'y2']) $(k).oninput = (e) => { const v = e.target.value.trim(); S[k] = /^-?\d{1,4}$/.test(v) ? +v : null; later(); };
+  $('open').onclick = () => $('open').setAttribute('aria-expanded', String($('panel').classList.toggle('show')));
+  $('done').onclick = () => { $('open').click(); $('open').scrollIntoView({ block: 'center' }); };
+  $('pills').onclick = (e) => { const k = e.target.dataset.p; if (!k) return; if (k === '*') Object.assign(S, blank()); else if (k === 'q' || k === 'k') S[k] = ''; else if (k === 'y') S.y1 = S.y2 = null; else delete S.sel[k]; render(); };
+  $('out').onclick = (e) => { const b = e.target.closest('.bk'); if (b) show(B[+b.dataset.i]); };
+  $('rand').onclick = () => show(shown[Math.floor(Math.random() * shown.length)]);
+  $('x').onclick = () => $('dlg').close();
+  $('dlg').onclick = (e) => { if (e.target === $('dlg')) return $('dlg').close(); const k = e.target.dataset.go; if (k) { $('dlg').close(); Object.assign(S, blank()); S.sel[k] = 1; render(); $('wtr').scrollIntoView(); } };
+  // era bars: click one, or drag across several
+  const range = (a, b) => { const lo = Math.min(a, b), hi = Math.max(a, b), y1 = lo ? ERA[lo][1] : null, y2 = hi < ERA.length - 1 ? ERA[hi][2] : null; if (y1 === S.y1 && y2 === S.y2) S.y1 = S.y2 = null; else { S.y1 = y1; S.y2 = y2; } render(); };
+  const at = (e) => { const b = document.elementFromPoint(e.clientX, e.clientY)?.closest('[data-e]'); return b ? +b.dataset.e : null; };
+  let from = null;
+  $('eras').onpointerdown = (e) => { from = at(e); };
+  $('eras').onpointerup = (e) => { const to = at(e); if (from != null && to != null) range(from, to); from = null; };
+  $('eras').onpointercancel = () => { from = null; };
+  $('eras').onkeydown = (e) => { const i = e.target.dataset.e; if (i && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); range(+i, +i); } };
+
+  $('wtr').hidden = false;
+  render();
+</script>
