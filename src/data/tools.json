@@ -35,6 +35,18 @@
       "Go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>.",
       "Allow notifications if your Mac asks. Then click the timer icon at the top of your screen, type “5m tea” and press Return."
     ],
+    "extras": [
+      {
+        "title": "Use Raycast? Start timers from there",
+        "intro": "Set up Timers first, then add it to Raycast as a Quicklink.",
+        "steps": [
+          "Open Raycast and run <strong>Create Quicklink</strong>.",
+          "Name it “Timers” and paste this as the link: <code>local-timers://manage</code>",
+          "Save it. Now type “Timers” in Raycast, press Return, and type your timer, like “5m tea.”"
+        ],
+        "outro": "You can give it a hotkey in Raycast's settings. Comfortable with code? There's also a <a href=\"https://github.com/bMobiustri/menu-bar-timers\">full Raycast extension</a> that lets you type the timer straight into Raycast."
+      }
+    ],
     "help": "Timers has no window, so look for its icon at the top right of your screen. If you hear nothing when a timer ends, check that your Mac isn't muted.",
     "note": "Opens when you log in; you can turn that off in its ••• menu. Your timers stay on your Mac.",
     "source": "https://github.com/bMobiustri/menu-bar-timers"

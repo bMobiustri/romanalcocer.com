@@ -5,11 +5,11 @@ import tools from '../data/tools.json';
 // To add a tool, add an entry to src/data/tools.json.
 //   action.type "download": put the file in public/downloads and point href at it.
 //   action.type "link": href is the web tool's address.
-// steps, help, note, needs and source are all optional.
+// steps, extras (more fold-out sections), help, note, needs and source are all optional.
 type Tool = {
   id: string; name: string; summary: string; needs?: string;
   action: { type: 'download' | 'link'; href: string; label: string };
-  steps?: string[]; help?: string; note?: string; source?: string;
+  steps?: string[]; extras?: { title: string; intro?: string; steps: string[]; outro?: string }[]; help?: string; note?: string; source?: string;
 };
 const all = tools as Tool[];
 ---
@@ -28,11 +28,19 @@ const all = tools as Tool[];
         {t.needs && <span class="meta">{t.needs}</span>}
       </p>
       {t.steps && (
-        <>
-          <h3>How to set it up</h3>
+        <details>
+          <summary>How to set it up</summary>
           <ol>{t.steps.map((s) => <li set:html={s} />)}</ol>
-        </>
+        </details>
       )}
+      {t.extras?.map((x) => (
+        <details>
+          <summary>{x.title}</summary>
+          {x.intro && <p set:html={x.intro} />}
+          <ol>{x.steps.map((s) => <li set:html={s} />)}</ol>
+          {x.outro && <p class="meta" set:html={x.outro} />}
+        </details>
+      ))}
       {t.help && <details><summary>Not working?</summary><p set:html={t.help} /></details>}
       {(t.note || t.source) && (
         <p class="meta">{t.note} {t.source && <a href={t.source}>See the code</a>}</p>
@@ -51,9 +59,10 @@ const all = tools as Tool[];
   }
   .button:hover { filter: brightness(1.1); }
   .button:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
-  ol { margin: 0 0 1.1rem; padding-left: 1.4rem; }
+  ol { margin: 0.6rem 0 1.1rem; padding-left: 1.4rem; }
   li { margin-bottom: 0.5rem; }
-  details { margin-bottom: 1.1rem; }
+  details { margin-bottom: 0.6rem; }
+  details + .meta { margin-top: 1.1rem; }
   summary { cursor: pointer; color: var(--accent); }
-  details p { margin: 0.5rem 0 0; }
+  details p { margin: 0.5rem 0 1.1rem; }
 </style>
