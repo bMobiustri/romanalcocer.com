@@ -1,4 +1,5 @@
-// Pulls finished books from the Readwise Books public feed into src/data/books.json.
+// Pulls finished books from the Readwise Books public feed into src/data/books.json,
+// and the Want to Read shelf into src/data/want-to-read.json.
 // Run: BOOKS_PUBLIC_TOKEN=... node scripts/sync-books.mjs
 // Missing covers are filled from Open Library (cached in src/data/lookup-cache.json).
 
@@ -10,6 +11,7 @@ const TOKEN = process.env.BOOKS_PUBLIC_TOKEN;
 if (!TOKEN) { console.error('BOOKS_PUBLIC_TOKEN is not set'); process.exit(1); }
 
 const OUT = new URL('../src/data/books.json', import.meta.url);
+const WANT = new URL('../src/data/want-to-read.json', import.meta.url);
 const CACHE = new URL('../src/data/lookup-cache.json', import.meta.url);
 const EXCLUDE = new URL('../src/data/books-exclude.json', import.meta.url);
 const OVERRIDES = new URL('../src/data/books-overrides.json', import.meta.url); // { "<id>": { url?, cover?, title?, author? } }
@@ -18,14 +20,14 @@ async function readJson(url, fallback) {
   try { return JSON.parse(await readFile(url, 'utf8')); } catch { return fallback; }
 }
 
-// --- 1. Fetch every finished book -------------------------------------------
-async function fetchAll() {
+// --- 1. Fetch every book on a shelf -----------------------------------------
+async function fetchAll(status, order) {
   const books = [];
   let cursor = null;
   do {
     const u = new URL(`${API}/books`);
-    u.searchParams.set('status', 'finished');
-    u.searchParams.set('order', '-finished_reading_at');
+    u.searchParams.set('status', status);
+    u.searchParams.set('order', order);
     u.searchParams.set('limit', '1000');
     if (cursor) u.searchParams.set('cursor', cursor);
     const res = await fetch(u, { headers: { 'Books-Public-Token': TOKEN } });
@@ -159,7 +161,7 @@ async function verifyImage(url) {
 }
 
 // --- main ---------------------------------------------------------------------
-const raw = await fetchAll();
+const raw = await fetchAll('finished', '-finished_reading_at');
 const cache = await readJson(CACHE, {});
 const exclude = new Set(await readJson(EXCLUDE, []));
 const overrides = await readJson(OVERRIDES, {});
@@ -202,3 +204,34 @@ await writeFile(CACHE, JSON.stringify(cache, null, 2) + '\n');
 
 const withCover = out.filter((b) => b.cover).length;
 console.log(`${out.length} books written; ${withCover} with covers (${olHits} via Open Library); ${out.filter((b) => b.url).length} linked to Readwise (${urlHits} via ISBN); ${out.filter((b) => !b.finished).length} undated.`);
+
+// --- want to read ---------------------------------------------------------------
+// Never fails the run: on any problem the last good want-to-read.json stays in place.
+// Genres, original years and blurbs live in src/data/want-to-read-notes.json, keyed by id.
+try {
+  const shelf = (await fetchAll('want_to_read', '-created')).filter((b) => !exclude.has(b.id));
+  if (!shelf.length) throw new Error('the feed returned no books');
+  if (shelf.some((b) => b.status && b.status !== 'want_to_read')) throw new Error('the feed returned books from other shelves');
+  const want = [];
+  for (const b of shelf) {
+    const p = b.product || {};
+    const title = (p.title || b.title).replace(/\s+/g, ' ').trim();
+    const author = p.author || b.author || '';
+    let cover = p.cover_url ? `${p.cover_url}?w=320` : '';
+    let url = p.store_url || null;
+    if (!cover || !url) {
+      const found = await lookup(cleanTitle(title), cleanAuthor(author), cache);
+      cover ||= found.cover;
+      url ||= found.url;
+    }
+    want.push({
+      id: b.id, title, subtitle: p.subtitle || b.subtitle || null, author, cover, url,
+      pages: p.page_count || null, added: b.created ? b.created.slice(0, 10) : null,
+    });
+  }
+  await writeFile(WANT, JSON.stringify(want, null, 2) + '\n');
+  await writeFile(CACHE, JSON.stringify(cache, null, 2) + '\n');
+  console.log(`${want.length} want-to-read books written; ${want.filter((b) => b.cover).length} with covers.`);
+} catch (e) {
+  console.warn(`::warning::Want to Read not updated: ${e.message}`);
+}
