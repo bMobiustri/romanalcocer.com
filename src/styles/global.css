@@ -61,5 +61,3 @@ blockquote { margin: 1.2rem 0; padding-left: 1rem; border-left: 2px solid var(--
 code { font-family: var(--font-mono); font-size: 0.85em; }
 pre { padding: 1rem; overflow-x: auto; border: 1px solid var(--rule); border-radius: 4px; }
 img { max-width: 100%; height: auto; }
-
-footer.site { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.85rem; }

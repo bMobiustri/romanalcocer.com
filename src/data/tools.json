@@ -4,7 +4,11 @@
     "name": "Safari full-page screenshot",
     "summary": "Copies a picture of an entire web page, including the parts you'd have to scroll to see. Press a key, then paste it anywhere.",
     "needs": "Mac with Safari, in English",
-    "action": { "type": "download", "href": "/downloads/Safari-Full-Page-Screenshot.shortcut", "label": "Download for Mac" },
+    "action": {
+      "type": "download",
+      "href": "/downloads/Safari-Full-Page-Screenshot.shortcut",
+      "label": "Download for Mac"
+    },
     "steps": [
       "Open the file you downloaded and click <strong>Add Shortcut</strong>.",
       "In the Shortcuts app's menu, go to <strong>Shortcuts → Settings → Advanced</strong> and turn on <strong>Allow Running Scripts</strong>.",
@@ -14,5 +18,25 @@
     "help": "If your Mac blocks it, open <strong>System Settings → Privacy &amp; Security → Accessibility</strong>, turn on <strong>Shortcuts</strong>, and try again. A save window flashes by while it works, so don't type until it's done.",
     "note": "Runs entirely on your Mac. Nothing is uploaded.",
     "source": "https://github.com/bMobiustri/mac-scripts/tree/main/safari-fullpage-screenshot"
+  },
+  {
+    "id": "menu-bar-timers",
+    "name": "Menu bar timers",
+    "summary": "Timers and alarms that count down at the top of your screen. Type them the way you'd say them: “5m tea” or “tomorrow 8am gym.”",
+    "needs": "Mac with macOS 15 or later",
+    "action": {
+      "type": "download",
+      "href": "/downloads/Timers.zip",
+      "label": "Download for Mac"
+    },
+    "steps": [
+      "Open the file you downloaded, then drag <strong>Timers</strong> into your <strong>Applications</strong> folder.",
+      "Open Timers. Your Mac will block it the first time because I haven't registered it with Apple. Click <strong>Done</strong>.",
+      "Go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>.",
+      "Allow notifications if your Mac asks. Then click the timer icon at the top of your screen, type “5m tea” and press Return."
+    ],
+    "help": "Timers has no window, so look for its icon at the top right of your screen. If you hear nothing when a timer ends, check that your Mac isn't muted.",
+    "note": "Opens when you log in; you can turn that off in its ••• menu. Your timers stay on your Mac.",
+    "source": "https://github.com/bMobiustri/menu-bar-timers"
   }
 ]
