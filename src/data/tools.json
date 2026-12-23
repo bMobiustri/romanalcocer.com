@@ -1,0 +1,18 @@
+[
+  {
+    "id": "safari-full-page-screenshot",
+    "name": "Safari full-page screenshot",
+    "summary": "Copies a picture of an entire web page, including the parts you'd have to scroll to see. Press a key, then paste it anywhere.",
+    "needs": "Mac with Safari, in English",
+    "action": { "type": "download", "href": "/downloads/Safari-Full-Page-Screenshot.shortcut", "label": "Download for Mac" },
+    "steps": [
+      "Open the file you downloaded and click <strong>Add Shortcut</strong>.",
+      "In the Shortcuts app's menu, go to <strong>Shortcuts → Settings → Advanced</strong> and turn on <strong>Allow Running Scripts</strong>.",
+      "Open the shortcut, click <strong>ⓘ</strong>, then <strong>Add Keyboard Shortcut</strong>, and press the keys you want. I use ⌘⇧8.",
+      "Go to any page in Safari and press your keys. Click <strong>Allow</strong> if your Mac asks. When you see “Full page copied,” paste with ⌘V."
+    ],
+    "help": "If your Mac blocks it, open <strong>System Settings → Privacy &amp; Security → Accessibility</strong>, turn on <strong>Shortcuts</strong>, and try again. A save window flashes by while it works, so don't type until it's done.",
+    "note": "Runs entirely on your Mac. Nothing is uploaded.",
+    "source": "https://github.com/bMobiustri/mac-scripts/tree/main/safari-fullpage-screenshot"
+  }
+]

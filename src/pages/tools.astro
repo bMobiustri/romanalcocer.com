@@ -1,0 +1,60 @@
+---
+import Base from '../layouts/Base.astro';
+import tools from '../data/tools.json';
+
+// To add a tool, add an entry to src/data/tools.json.
+//   action.type "download": put the file in public/downloads and point href at it.
+//   action.type "link": href is the web tool's address.
+// steps, help, note, needs and source are all optional.
+type Tool = {
+  id: string; name: string; summary: string; needs?: string;
+  action: { type: 'download' | 'link'; href: string; label: string };
+  steps?: string[]; help?: string; note?: string; source?: string;
+};
+const all = tools as Tool[];
+---
+<Base title="Tools" description="Small, free tools I've made, ready to use.">
+  <h1>Tools</h1>
+  <p class="meta">
+    Small things I've made for myself that you're welcome to use. They're free.
+    If you'd rather see the code, it's <a href="https://github.com/bMobiustri">on my GitHub</a>.
+  </p>
+
+  {all.map((t) => (
+    <section class="tool" id={t.id}>
+      <h2>{t.name}</h2>
+      <p>{t.summary}</p>
+      <p class="get">
+        <a class="button" href={t.action.href} download={t.action.type === 'download' ? '' : undefined}>{t.action.label}</a>
+        {t.needs && <span class="meta">{t.needs}</span>}
+      </p>
+      {t.steps && (
+        <>
+          <h3>How to set it up</h3>
+          <ol>{t.steps.map((s) => <li set:html={s} />)}</ol>
+        </>
+      )}
+      {t.help && <details><summary>Not working?</summary><p set:html={t.help} /></details>}
+      {(t.note || t.source) && (
+        <p class="meta">{t.note} {t.source && <a href={t.source}>See the code</a>}</p>
+      )}
+    </section>
+  ))}
+</Base>
+
+<style>
+  .tool { border-top: 1px solid var(--rule); margin-top: 2rem; }
+  .tool h2 { margin-top: 1.6rem; }
+  .get { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 1rem; }
+  .button {
+    display: inline-block; padding: 0.55rem 1.1rem; border-radius: 4px;
+    background: var(--accent); color: var(--bg); font-weight: 600; text-decoration: none;
+  }
+  .button:hover { filter: brightness(1.1); }
+  .button:focus-visible { outline: 2px solid var(--fg); outline-offset: 2px; }
+  ol { margin: 0 0 1.1rem; padding-left: 1.4rem; }
+  li { margin-bottom: 0.5rem; }
+  details { margin-bottom: 1.1rem; }
+  summary { cursor: pointer; color: var(--accent); }
+  details p { margin: 0.5rem 0 0; }
+</style>
