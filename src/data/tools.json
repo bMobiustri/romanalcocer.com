@@ -31,9 +31,9 @@
     },
     "steps": [
       "Open the file you downloaded, then drag <strong>Timers</strong> into your <strong>Applications</strong> folder.",
-      "Open Timers. Your Mac will block it the first time because I haven't registered it with Apple. Click <strong>Done</strong>.",
-      "Go to <strong>System Settings → Privacy &amp; Security</strong>, scroll down and click <strong>Open Anyway</strong>.",
-      "Allow notifications if your Mac asks. Then click the timer icon at the top of your screen, type “5m tea” and press Return."
+      "Open Timers. If your Mac says it was downloaded from the internet, click <strong>Open</strong>.",
+      "Allow notifications if your Mac asks.",
+      "Click the timer icon at the top of your screen, type “5m tea” and press Return."
     ],
     "extras": [
       {
