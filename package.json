@@ -10,7 +10,6 @@
     "books": "node scripts/sync-books.mjs"
   },
   "dependencies": {
-    "@astrojs/rss": "^4.0.0",
     "astro": "^5"
   },
   "devDependencies": {

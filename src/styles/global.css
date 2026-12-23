@@ -63,9 +63,3 @@ pre { padding: 1rem; overflow-x: auto; border: 1px solid var(--rule); border-rad
 img { max-width: 100%; height: auto; }
 
 footer.site { margin-top: 4rem; padding-top: 1rem; border-top: 1px solid var(--rule); color: var(--muted); font-size: 0.85rem; }
-
-/* Lists of posts */
-.post-list { list-style: none; padding: 0; margin: 0; }
-.post-list li { display: grid; grid-template-columns: 6.5rem 1fr; gap: 1rem; padding: 0.45rem 0; }
-.post-list .meta { font-variant-numeric: tabular-nums; }
-@media (max-width: 480px) { .post-list li { grid-template-columns: 1fr; gap: 0.1rem; } }

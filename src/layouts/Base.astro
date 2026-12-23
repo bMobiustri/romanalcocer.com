@@ -1,15 +1,13 @@
 ---
 import '../styles/global.css';
 interface Props { title?: string; description?: string; }
-const { title, description = 'Roman Alcocer — essays, notes, and a reading log.' } = Astro.props;
+const { title, description = 'Roman Alcocer — a reading log.' } = Astro.props;
 const siteName = 'Roman Alcocer';
 const fullTitle = title ? `${title} · ${siteName}` : siteName;
 const path = Astro.url.pathname;
 const nav = [
-  { href: '/essays', label: 'Essays' },
   { href: '/books', label: 'Books' },
   { href: '/want-to-read', label: 'Want to read' },
-  { href: '/about', label: 'About' },
 ];
 ---
 <!doctype html>
@@ -19,7 +17,6 @@ const nav = [
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
-    <link rel="alternate" type="application/rss+xml" title={siteName} href="/rss.xml" />
     <link rel="canonical" href={new URL(path, Astro.site)} />
   </head>
   <body>
@@ -30,7 +27,6 @@ const nav = [
           {nav.map((n) => (
             <a href={n.href} aria-current={path.startsWith(n.href) ? 'page' : undefined}>{n.label}</a>
           ))}
-          <a href="/rss.xml" title="RSS">RSS</a>
         </nav>
       </header>
       <main>
