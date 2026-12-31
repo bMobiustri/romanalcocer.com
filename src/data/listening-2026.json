@@ -1,0 +1,2226 @@
+{
+ "_comment": "Albums from the Apple Music privacy export (Container Details). Counted if more than half of it, or 30+ minutes, was played in one month; placed in the first such month.",
+ "year": 2026,
+ "through": "2026-11-22",
+ "albums": [
+  {
+   "id": 724435863,
+   "title": "Ambient 1: Music for Airports",
+   "artist": "Brian Eno",
+   "month": 1,
+   "months": [
+    1,
+    2,
+    3,
+    8
+   ],
+   "minutes": 401,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ee/71/42/ee71425d-6bc9-3df8-c90b-8539f59144ab/00724386649553.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/ambient-1-music-for-airports/724435863"
+  },
+  {
+   "id": 1818548779,
+   "title": "Getting Killed",
+   "artist": "Geese",
+   "month": 1,
+   "months": [
+    1,
+    4,
+    8,
+    10
+   ],
+   "minutes": 146,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0b/b8/f1/0bb8f1d7-1df0-20c0-9539-51d08058eeb1/5400863191436_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/getting-killed/1818548779"
+  },
+  {
+   "id": 1862934946,
+   "title": "Don't Be Dumb",
+   "artist": "A$AP Rocky",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 120,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/58/99/f1/5899f1b4-674b-3033-9e12-14348a9de396/196873986029.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/dont-be-dumb/1862934946"
+  },
+  {
+   "id": 1845322228,
+   "title": "The Universe Smiles Upon You ii",
+   "artist": "Khruangbin",
+   "month": 1,
+   "months": [
+    1,
+    5
+   ],
+   "minutes": 75,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/a0/4e/a9a04ef7-ccea-e8be-f1fc-bf1b61d24403/59334.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-universe-smiles-upon-you-ii/1845322228"
+  },
+  {
+   "id": 1766311546,
+   "title": "Izvir",
+   "artist": "Izvir",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 57,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/a0/11/0a/a0110ace-0a0f-b36f-9818-f6ca962e1ecc/3838898118968_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/izvir/1766311546"
+  },
+  {
+   "id": 1762504924,
+   "title": "Code Derivation",
+   "artist": "Robert Glasper",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 57,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a1/c3/6a/a1c36aeb-634a-f951-bdbe-5a924af7390c/24CRGIM44523.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/code-derivation/1762504924"
+  },
+  {
+   "id": 1443063578,
+   "title": "The Life of Pablo",
+   "artist": "Kanye West",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 54,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ab/74/4a/ab744ae9-235f-0a2f-9f8a-74ddee3c339e/16UMGIM37046.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-life-of-pablo/1443063578"
+  },
+  {
+   "id": 1755430264,
+   "title": "Mid Spiral",
+   "artist": "BADBADNOTGOOD",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 53,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/23/70/06/23700615-1f72-a4cb-146c-b40b47e8152e/191404145081.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/mid-spiral/1755430264"
+  },
+  {
+   "id": 1839040855,
+   "title": "Secret Love",
+   "artist": "Dry Cleaning",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 51,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f7/25/dc/f725dccc-c05e-31e6-d5f4-60e57f919863/191400086852.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/secret-love/1839040855"
+  },
+  {
+   "id": 1643048319,
+   "title": "MOTOMAMI +",
+   "artist": "ROSALÍA",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 50,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/cb/58/8b/cb588bc8-1872-b1ba-afb3-45c8b3e17e1d/886449876266.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/motomami/1643048319"
+  },
+  {
+   "id": 1839470844,
+   "title": "Death in the Business of Whaling",
+   "artist": "Searows",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 45,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1a/25/15/1a251522-9db2-1116-44b7-5470471426b4/199538580204.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/death-in-the-business-of-whaling/1839470844"
+  },
+  {
+   "id": 1615584999,
+   "title": "Harry's House",
+   "artist": "Harry Styles",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 42,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/2a/19/fb/2a19fb85-2f70-9e44-f2a9-82abe679b88e/886449990061.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/harrys-house/1615584999"
+  },
+  {
+   "id": 580708374,
+   "title": "Led Zeppelin II (Remastered)",
+   "artist": "Led Zeppelin",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 40,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1a/3d/bb/1a3dbb86-c1f8-737e-571f-d6b647a230be/dj.rhubuvkd.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/led-zeppelin-ii-remastered/580708374"
+  },
+  {
+   "id": 900672435,
+   "title": "Hozier (Expanded Edition)",
+   "artist": "Hozier",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 37,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5e/1b/f1/5e1bf1de-e5f1-e73e-0752-e7882b4f2d57/886444718820.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/hozier-expanded-edition/900672435"
+  },
+  {
+   "id": 714861155,
+   "title": "Apollo: Atmospheres and Soundtracks",
+   "artist": "Brian Eno, Daniel Lanois & Roger Eno",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 36,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/99/3b/d1/993bd1fa-13ab-7898-6993-bc4da32be961/00724356364752.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/apollo-atmospheres-and-soundtracks/714861155"
+  },
+  {
+   "id": 724653175,
+   "title": "Ambient 2: The Plateaux of Mirror",
+   "artist": "Brian Eno",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 34,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/77/34/cb/7734cb44-688f-0a0f-6d09-ed12977f4c5e/00724386649751.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/ambient-2-the-plateaux-of-mirror/724653175"
+  },
+  {
+   "id": 6783418053,
+   "title": "It Could Be Worse",
+   "artist": "Samm Henshaw",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 33,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/04/43/35/04433559-c573-f844-6e7f-968f06567fa3/820233868938.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/it-could-be-worse/6783418053"
+  },
+  {
+   "id": 1440951879,
+   "title": "Birth of the Cool",
+   "artist": "Miles Davis",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 33,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/c2/0b/d4/c20bd438-fc2b-f911-bcd7-793c50c2961f/05099963651850.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/birth-of-the-cool/1440951879"
+  },
+  {
+   "id": 1738677459,
+   "title": "Know By Heart",
+   "artist": "The American Analog Set",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 29,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1a/28/e1/1a28e176-b17a-cd4f-c7b9-f5990b291c81/45355.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/know-by-heart/1738677459"
+  },
+  {
+   "id": 1794429092,
+   "title": "I'll Be Waving As You Drive Away",
+   "artist": "Hayden Pedigo",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 29,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/28/ea/7e/28ea7ed2-42bc-10c9-218f-c52e9ea790b2/184923137460_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/ill-be-waving-as-you-drive-away/1794429092"
+  },
+  {
+   "id": 1683445472,
+   "title": "Thinking In Textures",
+   "artist": "Chet Faker",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 29,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/ed/8e/bd/ed8ebda9-3ab3-7405-cfde-a2441c73213e/5400863137939_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/thinking-in-textures/1683445472"
+  },
+  {
+   "id": 1286467465,
+   "title": "Pink Remixes - EP",
+   "artist": "Four Tet",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 28,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/51/32/ec/5132ecd6-fdf7-61e9-7214-2c2ac43741d9/5051142089519_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/pink-remixes-ep/1286467465"
+  },
+  {
+   "id": 1654111915,
+   "title": "Down Rounder",
+   "artist": "Cat Clyde",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 25,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/8d/6f/f6/8d6ff67b-5f17-f4a5-05c0-4bc384007bce/197187423163.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/down-rounder/1654111915"
+  },
+  {
+   "id": 1870965112,
+   "title": "Everywhere You Look",
+   "artist": "Curren$y",
+   "month": 1,
+   "months": [
+    1
+   ],
+   "minutes": 11,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/08/a4/9a/08a49adc-4719-dbd8-1cc5-9f170d3560c2/199316451641_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/everywhere-you-look/1870965112"
+  },
+  {
+   "id": 1588480719,
+   "title": "All Eyez On Me",
+   "artist": "2Pac",
+   "month": 2,
+   "months": [
+    2,
+    9
+   ],
+   "minutes": 101,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/33/84/fc/3384fc51-1eeb-e78f-2770-14844fcdd3b5/21UM1IM16262.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/all-eyez-on-me/1588480719"
+  },
+  {
+   "id": 1875080726,
+   "title": "The Fall-Off",
+   "artist": "J. Cole",
+   "month": 2,
+   "months": [
+    2
+   ],
+   "minutes": 65,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4a/8a/7c/4a8a7caa-73de-7343-092e-0ac2e97f4b2d/26UMGIM15402.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-fall-off/1875080726"
+  },
+  {
+   "id": 1870281314,
+   "title": "Patchwork",
+   "artist": "Charlotte Day Wilson",
+   "month": 2,
+   "months": [
+    2
+   ],
+   "minutes": 41,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/cb/58/e6/cb58e633-c0d6-51bf-9dd5-2fa5d0ec30b2/191404165256.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/patchwork/1870281314"
+  },
+  {
+   "id": 1858386028,
+   "title": "Hen's Teeth",
+   "artist": "Iron & Wine",
+   "month": 2,
+   "months": [
+    2
+   ],
+   "minutes": 39,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/1c/65/59/1c6559a0-28e0-f732-bfaa-ff2e8585bd7d/098787170764.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/hens-teeth/1858386028"
+  },
+  {
+   "id": 1842916571,
+   "title": "COLD 2 THE TOUCH",
+   "artist": "Angel Du$t",
+   "month": 2,
+   "months": [
+    2
+   ],
+   "minutes": 38,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/69/cf/75/69cf7540-e24a-1e21-3faf-822b19ae761e/59154.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/cold-2-the-touch/1842916571"
+  },
+  {
+   "id": 1846189472,
+   "title": "A Love For Strangers",
+   "artist": "Chet Faker",
+   "month": 2,
+   "months": [
+    2
+   ],
+   "minutes": 31,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/43/bb/e3/43bbe3fa-920a-4119-9bdf-26ce35781286/4099964177046.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/a-love-for-strangers/1846189472"
+  },
+  {
+   "id": 1871606164,
+   "title": "Everybody's Gotta Learn Sometime",
+   "artist": "Beck",
+   "month": 2,
+   "months": [
+    2
+   ],
+   "minutes": 30,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/13/76/02/1376023a-8ac6-b041-f16b-6670008124f5/ticket.crmdtmqc.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/everybodys-gotta-learn-sometime/1871606164"
+  },
+  {
+   "id": 1852566184,
+   "title": "Wuthering Heights",
+   "artist": "Charli xcx",
+   "month": 2,
+   "months": [
+    2
+   ],
+   "minutes": 27,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a8/e6/66/a8e6669b-9028-900c-adb9-05d4ddee4625/075679591906.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/wuthering-heights/1852566184"
+  },
+  {
+   "id": 300948043,
+   "title": "Remain In Light",
+   "artist": "Talking Heads",
+   "month": 2,
+   "months": [
+    2
+   ],
+   "minutes": 25,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/5f/5b/mzi.zzquknhm.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/remain-in-light/300948043"
+  },
+  {
+   "id": 1871043259,
+   "title": "PEACE",
+   "artist": "Terrace Martin",
+   "month": 2,
+   "months": [
+    2
+   ],
+   "minutes": 19,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/ad/03/8e/ad038eeb-3c61-6cab-ead3-f8ebd001a89a/199316452648_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/peace/1871043259"
+  },
+  {
+   "id": 1885628066,
+   "title": "Lane 8 Spring 2026 Mixtape (DJ Mix)",
+   "artist": "Lane 8",
+   "month": 3,
+   "months": [
+    3,
+    8
+   ],
+   "minutes": 183,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/a9/b9/dea9b901-2c85-a219-2dca-daba2236b763/f9a9f4f4-6ba2-478c-b94b-9ce74ba721aa.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/lane-8-spring-2026-mixtape-dj-mix/1885628066"
+  },
+  {
+   "id": 1870984032,
+   "title": "Kiss All The Time. Disco, Occasionally.",
+   "artist": "Harry Styles",
+   "month": 3,
+   "months": [
+    3,
+    4
+   ],
+   "minutes": 149,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/41/6a/07416a78-38b9-2d47-7ce8-8a52a44c510f/196874010112.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/kiss-all-the-time-disco-occasionally/1870984032"
+  },
+  {
+   "id": 594180316,
+   "title": "Chopin: Nocturnes",
+   "artist": "Arthur Rubinstein",
+   "month": 3,
+   "months": [
+    3,
+    6
+   ],
+   "minutes": 142,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features125/v4/fa/f7/54/faf7540e-3346-b548-55d8-8617ce707554/dj.hbpmuqwc.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/chopin-nocturnes/594180316"
+  },
+  {
+   "id": 195763258,
+   "title": "The Vanishing American Family",
+   "artist": "ScubaZ",
+   "month": 3,
+   "months": [
+    3,
+    4
+   ],
+   "minutes": 114,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/d1/34/67/d134679e-6f58-16c6-520a-66c789e1d727/mzi.cxdpltmy.tif/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-vanishing-american-family/195763258"
+  },
+  {
+   "id": 1768842620,
+   "title": "Seed of a Seed",
+   "artist": "Haley Heynderickx",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 103,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b0/fd/89/b0fd89a9-cc3b-e264-5a9d-bb57f17d996f/198846280752.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/seed-of-a-seed/1768842620"
+  },
+  {
+   "id": 1871040578,
+   "title": "PERSPECTIVE",
+   "artist": "Terrace Martin",
+   "month": 3,
+   "months": [
+    3,
+    8
+   ],
+   "minutes": 86,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/17/c2/1f/17c21f72-d31d-b5fe-2c32-c0cdb346d0a2/199316452693_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/perspective/1871040578"
+  },
+  {
+   "id": 1867357197,
+   "title": "ALL THE D0GS ARE BARKING - EP",
+   "artist": "2D0GS",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 80,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b8/fc/b6/b8fcb60a-33e8-83a5-d996-d72eb25f0cf2/198704939785_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/all-the-d0gs-are-barking-ep/1867357197"
+  },
+  {
+   "id": 1874078813,
+   "title": "Man on the Run (Music from the Motion Picture Soundtrack)",
+   "artist": "Paul McCartney & Wings",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 66,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/84/35/d3/8435d352-0b0b-3b96-1572-8b60ab6b307c/25UM1IM86313.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/man-on-the-run-music-from-the-motion-picture-soundtrack/1874078813"
+  },
+  {
+   "id": 1888625054,
+   "title": "Strictly 4 The Scythe",
+   "artist": "Denzel Curry",
+   "month": 3,
+   "months": [
+    3,
+    5
+   ],
+   "minutes": 61,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/11/9e/fa/119efae0-6ad0-75d9-4cf4-e61839e0a3ca/25CRGIM52491.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/strictly-4-the-scythe/1888625054"
+  },
+  {
+   "id": 1861997858,
+   "title": "Mud Blood Bone",
+   "artist": "Cat Clyde",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 58,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7b/b0/81/7bb08164-4550-960b-e127-6037849d776a/25CRGIM52269.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/mud-blood-bone/1861997858"
+  },
+  {
+   "id": 282213298,
+   "title": "Porgy and Bess",
+   "artist": "Miles Davis",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 58,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features114/v4/81/a2/25/81a225b3-f40b-170f-5e26-230a1cf1f0ca/dj.ueirgdtz.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/porgy-and-bess/282213298"
+  },
+  {
+   "id": 1862845733,
+   "title": "Ricochet",
+   "artist": "Snail Mail",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 57,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/90/80/1f/90801fac-96f0-17f4-5335-50b33857666a/191401220972.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/ricochet/1862845733"
+  },
+  {
+   "id": 1837237742,
+   "title": "The Mountain",
+   "artist": "Gorillaz",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 46,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/b5/3f/86b53fc7-cc73-c735-17fb-549fc459edca/199538459005.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-mountain/1837237742"
+  },
+  {
+   "id": 1443413822,
+   "title": "Band On The Run (2010 Remaster)",
+   "artist": "Paul McCartney & Wings",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 46,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d0/eb/a2/d0eba251-1ed7-03f1-6544-4a81179917aa/25UMGIM58042.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/band-on-the-run-2010-remaster/1443413822"
+  },
+  {
+   "id": 1875376427,
+   "title": "Live Forever",
+   "artist": "Hurray for the Riff Raff",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 41,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0f/fe/1b/0ffe1b37-6fc8-d80a-2c69-644dedd111c3/075597893236.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/live-forever/1875376427"
+  },
+  {
+   "id": 1862353780,
+   "title": "Trying Times",
+   "artist": "James Blake",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 38,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f2/44/f7/f244f787-d498-d60d-4a32-3ad34c1f43d6/00198704897474_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/trying-times/1862353780"
+  },
+  {
+   "id": 1883389162,
+   "title": "Trigunayantrakah - EP",
+   "artist": "Jai Juu",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 37,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/0e/9a/54/0e9a54c8-5bfc-300f-6c50-9279d13d9815/8718723313865.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/trigunayantrakah-ep/1883389162"
+  },
+  {
+   "id": 1779751016,
+   "title": "Nothing",
+   "artist": "DARKSIDE",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 37,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/81/fd/63/81fd63f1-acaf-6e90-aef4-a380e62a4a9b/191401211574.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/nothing/1779751016"
+  },
+  {
+   "id": 1440841450,
+   "title": "Get Rich or Die Tryin' (Bonus Track Version)",
+   "artist": "50 Cent",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 36,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/51/a6/c9/51a6c989-f81d-42b3-c94c-e889a7c07885/06UMGIM15592.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/get-rich-or-die-tryin-bonus-track-version/1440841450"
+  },
+  {
+   "id": 1860276153,
+   "title": "You’re Free to Go",
+   "artist": "Anjimile",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 35,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/92/fd/f592fd6d-7be5-2109-3d74-6b1ef05c8b7c/191400082274.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/youre-free-to-go/1860276153"
+  },
+  {
+   "id": 1840328759,
+   "title": "2D0GS - EP",
+   "artist": "2D0GS",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 32,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b7/89/ba/b789ba4a-2d4e-076b-8051-8da98d00f3e1/198704734540_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/2d0gs-ep/1840328759"
+  },
+  {
+   "id": 1332022638,
+   "title": "Time & Space",
+   "artist": "Turnstile",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 25,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/9f/8e/2b/9f8e2b2f-0b4d-3658-0e0e-1e335122edcc/016861744236.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/time-space/1332022638"
+  },
+  {
+   "id": 1131207436,
+   "title": "The End of Comedy",
+   "artist": "Drugdealer",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 24,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music20/v4/6d/aa/08/6daa08b9-99b3-758b-6242-71ce9d9a67f1/dj.cswpzgux.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-end-of-comedy/1131207436"
+  },
+  {
+   "id": 1097862870,
+   "title": "Kid A",
+   "artist": "Radiohead",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 24,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/bd/8e/13/bd8e1358-b367-a689-cb84-cebd0b067dc4/634904078263.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/kid-a/1097862870"
+  },
+  {
+   "id": 1868763221,
+   "title": "BIG MAMA",
+   "artist": "Flying Lotus",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 22,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/de/42/dade42af-2ec6-495c-784d-b4dc4365d22b/5054429205497.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/big-mama/1868763221"
+  },
+  {
+   "id": 1831132135,
+   "title": "SEE YOU WHEN I GET BACK",
+   "artist": "Inner Wave",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 20,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/19/ba/41/19ba41f0-b4cb-a8f8-eb6e-89a897126004/067003181655.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/see-you-when-i-get-back/1831132135"
+  },
+  {
+   "id": 1884602016,
+   "title": "Spring Forward - EP",
+   "artist": "Florence Road",
+   "month": 3,
+   "months": [
+    3
+   ],
+   "minutes": 17,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/9d/56/a7/9d56a73d-2478-8900-46f5-4ebae42d70d0/5026854888583.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/spring-forward-ep/1884602016"
+  },
+  {
+   "id": 611523227,
+   "title": "Rounds (Special Anniversary Edition)",
+   "artist": "Four Tet",
+   "month": 4,
+   "months": [
+    4,
+    5
+   ],
+   "minutes": 184,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/27/e8/2e/27e82e09-f27e-46c9-1d06-81268aa492e2/ROUNDS.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/rounds-special-anniversary-edition/611523227"
+  },
+  {
+   "id": 1752875352,
+   "title": "Cascade",
+   "artist": "Floating Points",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 146,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/9d/a5/3f/9da53f24-8e91-bac8-588a-71fbc033ca45/5054429190212.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/cascade/1752875352"
+  },
+  {
+   "id": 714499703,
+   "title": "The Pearl",
+   "artist": "Harold Budd & Brian Eno",
+   "month": 4,
+   "months": [
+    4,
+    5
+   ],
+   "minutes": 114,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/7d/f7/8a/7df78a98-2a85-9175-828f-8aa997eb1bfe/00094633197657.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-pearl/714499703"
+  },
+  {
+   "id": 1861531667,
+   "title": "Distracted",
+   "artist": "Thundercat",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 51,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/9b/5f/8a9b5f98-1ba4-ea86-c70d-2bc19919e99d/5054429208733.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/distracted/1861531667"
+  },
+  {
+   "id": 1782188661,
+   "title": "In Waves (Deluxe)",
+   "artist": "Jamie xx",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 46,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/71/8e/3d718e96-3a34-69bd-8d68-0798d5a8c180/889030041579.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/in-waves-deluxe/1782188661"
+  },
+  {
+   "id": 1877035065,
+   "title": "Box for Buddy, Box for Star (Super Deluxe)",
+   "artist": "This Is Lorelei",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 44,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/3d/61/fd/3d61fdbf-85ef-7ad2-2b66-b86defb8d2c5/124060.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/box-for-buddy-box-for-star-super-deluxe/1877035065"
+  },
+  {
+   "id": 1672582659,
+   "title": "Spirit They're Gone, Spirit They've Vanished (Remastered 2023)",
+   "artist": "Animal Collective",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 41,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/0a/51/a1/0a51a1dc-d7d5-5883-e452-47e5b81eb071/887830017565.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/spirit-theyre-gone-spirit-theyve-vanished-remastered-2023/1672582659"
+  },
+  {
+   "id": 1016523593,
+   "title": "Bach: The Goldberg Variations, BWV 988 (1981 Recording, Remastered)",
+   "artist": "Glenn Gould",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 39,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/51/95/c2/5195c22f-e480-e53a-e04b-85cd603e685d/886445085471.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/bach-the-goldberg-variations-bwv-988-1981-recording/1016523593"
+  },
+  {
+   "id": 1886698376,
+   "title": "1983",
+   "artist": "Flying Lotus",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 34,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4c/06/4b/4c064b3a-5195-44ab-7c15-2e4fe0db195d/5054429208597.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/1983/1886698376"
+  },
+  {
+   "id": 1870867411,
+   "title": "POMPEII // UTILITY",
+   "artist": "Earl Sweatshirt, MIKE & SURF GANG",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 33,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/93/5b/dc/935bdc06-632e-81a1-6e8f-3a9b602c6039/5056818807527.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/pompeii-utility/1870867411"
+  },
+  {
+   "id": 1890298647,
+   "title": "Alexandra Palace, London, Feb 27, 2026 (DJ Mix)",
+   "artist": "Fred again.. & Thomas Bangalter",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 30,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c1/8f/79/c18f791e-4ef9-3be5-1262-d6442c95d9b8/628e8e42-66e7-42f6-b78e-4c12c8399d5f.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/alexandra-palace-london-feb-27-2026-dj-mix/1890298647"
+  },
+  {
+   "id": 3274396,
+   "title": "Mouthfuls",
+   "artist": "Fruit Bats",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 27,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/y2003/m10/d20/h23/s05.cbvnjhmh.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/mouthfuls/3274396"
+  },
+  {
+   "id": 1861644307,
+   "title": "Honora",
+   "artist": "Flea",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 27,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/65/ce/0565ced3-0441-f4fd-b603-319d244eb8c8/075597893649.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/honora/1861644307"
+  },
+  {
+   "id": 1877910655,
+   "title": "Long Long Road",
+   "artist": "Ringo Starr",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 27,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/57/ff/72/57ff7236-a492-736d-1c62-0f9d81282147/26UMGIM06906.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/long-long-road/1877910655"
+  },
+  {
+   "id": 1874140283,
+   "title": "LOCAL ART DEALER, Vol. 1",
+   "artist": "Kota the Friend",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 25,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/cf/b1/60/cfb1602f-bacf-6965-647a-3c39c86ebbda/artwork.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/local-art-dealer-vol-1/1874140283"
+  },
+  {
+   "id": 1875182272,
+   "title": "Sands of Time - EP",
+   "artist": "Mikrotakt",
+   "month": 4,
+   "months": [
+    4
+   ],
+   "minutes": 22,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/76/00/ea/7600eab1-3153-9abb-0d38-7b17917824db/8718723310291.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/sands-of-time-ep/1875182272"
+  },
+  {
+   "id": 1543972222,
+   "title": "Parallel",
+   "artist": "Four Tet",
+   "month": 5,
+   "months": [
+    5,
+    6,
+    8,
+    10
+   ],
+   "minutes": 473,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/15/31/1b/15311bff-27a7-433a-d454-a8cfb38fca71/3663729143181_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/parallel/1543972222"
+  },
+  {
+   "id": 1894315301,
+   "title": "BULLDAWG",
+   "artist": "Kenny Mason",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 116,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/62/04/dd/6204dd33-4696-79a8-b514-cc05f2f19823/075679581679.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/bulldawg/1894315301"
+  },
+  {
+   "id": 1862654211,
+   "title": "The Blueprint Collector's Edition (Explicit Version)",
+   "artist": "JAŸ-Z",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 61,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/36/35/b4/3635b4ff-f85a-7898-5571-17e634f547e2/09UMGIM27946.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-blueprint-collectors-edition-explicit-version/1862654211"
+  },
+  {
+   "id": 1563369236,
+   "title": "To See the Next Part of the Dream",
+   "artist": "Parannoul",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 54,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/84/67/1b/84671b2c-f97f-5280-0b73-383bcc8e4f29/Parannoul_ToSeeTheNextPartOfTheDream_3000.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/to-see-the-next-part-of-the-dream/1563369236"
+  },
+  {
+   "id": 380589462,
+   "title": "There Goes Rhymin' Simon (Bonus Tracks Edition)",
+   "artist": "Paul Simon",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 51,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/84/c2/26/84c226c7-d880-132d-6537-480b2f46c8be/884977674491.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/there-goes-rhymin-simon-bonus-tracks-edition/380589462"
+  },
+  {
+   "id": 1492263092,
+   "title": "Blue",
+   "artist": "Joni Mitchell",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 47,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/00/a2/43/00a24363-cf69-bfd2-a26a-a042d57ab141/075992719926.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/blue/1492263092"
+  },
+  {
+   "id": 1501382860,
+   "title": "Sixteen Oceans",
+   "artist": "Four Tet",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 44,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/34/b0/7f/34b07f62-22a4-9906-e62c-17b77fb5f1ff/3663729105363_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/sixteen-oceans/1501382860"
+  },
+  {
+   "id": 1675152418,
+   "title": "Mozart: Piano",
+   "artist": "Katya Kramer-Lapin, Vladislav Mikhalchuk & Mikhail Mordvinov",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 41,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/91/78/92/917892a2-12a3-1200-e6e8-1938f492d2e3/cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/mozart-piano/1675152418"
+  },
+  {
+   "id": 1762446082,
+   "title": "Mind Games (Meditation Mixes)",
+   "artist": "John Lennon",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 32,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e8/c0/07/e8c00713-e43a-89b5-d1cf-e04aacfb9666/24UMGIM84637.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/mind-games-meditation-mixes/1762446082"
+  },
+  {
+   "id": 1894193100,
+   "title": "Pigeons & Planes Presents: See You Next Year 3",
+   "artist": "See You Next Year",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 29,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e3/6d/1a/e36d1ad8-4c75-81d7-6e18-3a4b07aea43d/823375125853_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/pigeons-planes-presents-see-you-next-year-3/1894193100"
+  },
+  {
+   "id": 1139014632,
+   "title": "Dream On (Bonus Track Version)",
+   "artist": "George Duke",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 27,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music60/v4/89/40/90/89409004-f15f-78ec-de37-568d015c67e1/886445788921.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/dream-on-bonus-track-version/1139014632"
+  },
+  {
+   "id": 1642995371,
+   "title": "Revolver (2022 Mix)",
+   "artist": "The Beatles",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 19,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/97/f4/3a/97f43ab4-9fdf-7a41-e430-7c6c313f3883/13UMGIM63887.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/revolver-2022-mix/1642995371"
+  },
+  {
+   "id": 1889798796,
+   "title": "Baby Love Cry - EP",
+   "artist": "Four Tet",
+   "month": 5,
+   "months": [
+    5
+   ],
+   "minutes": 16,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/94/82/05/9482059e-d5d8-d9ae-bdd0-ec3d1a085e5a/3663729439482_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/baby-love-cry-ep/1889798796"
+  },
+  {
+   "id": 1850548266,
+   "title": "Live from Lyon, France, Oct 24, 2025 (DJ Mix)",
+   "artist": "Fred again.., Floating Points & Caribou",
+   "month": 6,
+   "months": [
+    6
+   ],
+   "minutes": 186,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d3/16/73/d3167384-9642-1370-9f74-ca0061a56ac6/e02b18e3-8ac7-432c-985a-c8ebd7155ef1.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/live-from-lyon-france-oct-24-2025-dj-mix/1850548266"
+  },
+  {
+   "id": 1883176984,
+   "title": "Middle of Nowhere",
+   "artist": "Kacey Musgraves",
+   "month": 6,
+   "months": [
+    6,
+    10
+   ],
+   "minutes": 111,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/34/80/54348027-2a5d-c1d4-28cf-4570080baf0d/ticket.ntlfhbfe.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/middle-of-nowhere/1883176984"
+  },
+  {
+   "id": 1455019501,
+   "title": "Slide",
+   "artist": "George Clanton",
+   "month": 6,
+   "months": [
+    6
+   ],
+   "minutes": 75,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/09/12/99/09129969-2ebe-9706-8682-e7c4565cc1f3/artwork.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/slide/1455019501"
+  },
+  {
+   "id": 1636373860,
+   "title": "Reasonable Doubt",
+   "artist": "JAŸ-Z",
+   "month": 6,
+   "months": [
+    6
+   ],
+   "minutes": 67,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/1a/46/10/1a461001-637a-8438-3722-6100ebaad434/1549.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/reasonable-doubt/1636373860"
+  },
+  {
+   "id": 1740733246,
+   "title": "RITUAL",
+   "artist": "Jon Hopkins",
+   "month": 6,
+   "months": [
+    6
+   ],
+   "minutes": 66,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d5/d0/7d/d5d07d81-9199-4d9f-c2c3-e58e81f5947c/887828052394.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/ritual/1740733246"
+  },
+  {
+   "id": 1876952750,
+   "title": "American Stories",
+   "artist": "Rostam",
+   "month": 6,
+   "months": [
+    6,
+    7
+   ],
+   "minutes": 55,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/1a/9b/341a9b69-3b1f-aa42-a384-3992e6bd8139/62463.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/american-stories/1876952750"
+  },
+  {
+   "id": 1146195596,
+   "title": "Blonde",
+   "artist": "Frank Ocean",
+   "month": 6,
+   "months": [
+    6
+   ],
+   "minutes": 54,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/45/68/bb4568f3-68cd-619d-fbcb-4e179916545d/BlondCover-Final.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/blonde/1146195596"
+  },
+  {
+   "id": 1681161862,
+   "title": "Shadow Kingdom",
+   "artist": "Bob Dylan",
+   "month": 6,
+   "months": [
+    6
+   ],
+   "minutes": 53,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c5/1e/3f/c51e3f1e-0696-f322-64d6-ee84fe6e48da/196589814418.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/shadow-kingdom/1681161862"
+  },
+  {
+   "id": 1476702180,
+   "title": "Unknown Pleasures (2019 Digital Master)",
+   "artist": "Joy Division",
+   "month": 6,
+   "months": [
+    6
+   ],
+   "minutes": 44,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/13/90/c0/1390c072-4249-3739-7b3d-fd73ee4a5698/825646562831.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/unknown-pleasures-2019-digital-master/1476702180"
+  },
+  {
+   "id": 1892136714,
+   "title": "bitknot",
+   "artist": "feeble little horse",
+   "month": 6,
+   "months": [
+    6
+   ],
+   "minutes": 44,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/86/c2/73/86c27309-6d66-2f09-06a7-5126fddddd56/463.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/bitknot/1892136714"
+  },
+  {
+   "id": 1512954620,
+   "title": "Articulation",
+   "artist": "Rival Consoles",
+   "month": 6,
+   "months": [
+    6
+   ],
+   "minutes": 34,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/8a/2d/c7/8a2dc76a-32f7-dafa-d6d7-5e9becf64eb2/3663729122148_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/articulation/1512954620"
+  },
+  {
+   "id": 1891759873,
+   "title": "Thomas Bangalter: Mirage - Ballet for 16 Dancers",
+   "artist": "Thomas Bangalter",
+   "month": 6,
+   "months": [
+    6
+   ],
+   "minutes": 27,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/1d/e0/ef/1de0ef55-dfa8-fcf6-0ed5-3a5d717d6716/5026854785073.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/thomas-bangalter-mirage-ballet-for-16-dancers/1891759873"
+  },
+  {
+   "id": 1672079958,
+   "title": "Girl with Fish",
+   "artist": "feeble little horse",
+   "month": 6,
+   "months": [
+    6
+   ],
+   "minutes": 19,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b7/7a/81/b77a8126-957d-7501-5eeb-c29739f2f5c9/334.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/girl-with-fish/1672079958"
+  },
+  {
+   "id": 1653360303,
+   "title": "Fatboy Slim at CRSSD Festival Fall '22: The Palms (DJ Mix)",
+   "artist": "Fatboy Slim",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 80,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/54/1a/c9/541ac962-a483-dd42-d507-9a19f7a53433/a48ea5e9-2e50-49f6-99fc-0b2984ddc02e.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/fatboy-slim-at-crssd-festival-fall-22-the-palms-dj-mix/1653360303"
+  },
+  {
+   "id": 1434909691,
+   "title": "Giblet Gravy (Bonus Track Version)",
+   "artist": "George Benson",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 56,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music113/v4/46/9a/63/469a631e-beb7-a457-52cb-51585b143c88/06UMGIM22921.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/giblet-gravy-bonus-track-version/1434909691"
+  },
+  {
+   "id": 203977349,
+   "title": "Salsa Classics Essentials",
+   "artist": "Various Artists",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 47,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music/05/6f/54/mzi.gtqpqaiu.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/salsa-classics-essentials/203977349"
+  },
+  {
+   "id": 943081032,
+   "title": "Gliss Riffer",
+   "artist": "Dan Deacon",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 40,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/fc/aa/3b/fcaa3bdc-fcea-0d93-e44a-1998365bc3af/GlissRifferCVR2400.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/gliss-riffer/943081032"
+  },
+  {
+   "id": 1886481825,
+   "title": "Lordy",
+   "artist": "Houndmouth",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 40,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/13/f7/2b13f7e8-b4ec-6ce1-0001-a87ff72ba4ab/31152.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/lordy/1886481825"
+  },
+  {
+   "id": 1802718808,
+   "title": "瀏海被風吹得整個飛起來",
+   "artist": "Huan Huan",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 36,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/db/15/3c/db153c2b-05de-8a05-e5a8-c7fea4275685/4711232860305.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/%E7%80%8F%E6%B5%B7%E8%A2%AB%E9%A2%A8%E5%90%B9%E5%BE%97%E6%95%B4%E5%80%8B%E9%A3%9B%E8%B5%B7%E4%BE%86/1802718808"
+  },
+  {
+   "id": 207443884,
+   "title": "Rocky IV (Original Motion Picture Soundtrack)",
+   "artist": "Various Artists",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 35,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Features115/v4/49/21/4d/49214d77-2eb5-60a1-75d3-67d30b449326/dj.szkhyuyj.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/rocky-iv-original-motion-picture-soundtrack/207443884"
+  },
+  {
+   "id": 1756731908,
+   "title": "Classic Theme - EP",
+   "artist": "SBTRKT",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 32,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/7a/5b/ca/7a5bca4d-1933-75fe-11ee-7e76928daac0/859790900355_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/classic-theme-ep/1756731908"
+  },
+  {
+   "id": 6774745611,
+   "title": "Music, Fashion, Film",
+   "artist": "Charli xcx",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 31,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/bd/5c/34bd5c11-fc93-a067-f495-12293a4bb9c1/075679573865.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/music-fashion-film/6774745611"
+  },
+  {
+   "id": 1893827600,
+   "title": "Gloorp Life",
+   "artist": "Gloorp",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 29,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2d/dc/45/2ddc45f7-26c5-664c-9115-7a14876c24a1/125931.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/gloorp-life/1893827600"
+  },
+  {
+   "id": 1497732972,
+   "title": "Inner Song",
+   "artist": "Kelly Lee Owens",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 28,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b4/6a/bc/b46abc53-1632-7310-78af-57d753afd06e/35595.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/inner-song/1497732972"
+  },
+  {
+   "id": 1887627836,
+   "title": "Cry Baby",
+   "artist": "Vince Staples",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 26,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3e/40/16/3e401628-6974-3bbd-b2c0-e73708f8715f/26CRGIM53564.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/cry-baby/1887627836"
+  },
+  {
+   "id": 1530995854,
+   "title": "Put Your Head Above The Parakeets - EP",
+   "artist": "HAAi",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 18,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/bc/92/77/bc9277ec-c8bd-25f4-3276-ea2328a76133/724596998359.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/put-your-head-above-the-parakeets-ep/1530995854"
+  },
+  {
+   "id": 1440832384,
+   "title": "Rocky (Original Motion Picture Score)",
+   "artist": "Bill Conti",
+   "month": 7,
+   "months": [
+    7
+   ],
+   "minutes": 16,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/66/5d/4e/665d4e4b-223d-4e8e-ceac-79c0c502d749/00602547272881.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/rocky-original-motion-picture-score/1440832384"
+  },
+  {
+   "id": 1894298100,
+   "title": "Pure Devotion",
+   "artist": "Overmono",
+   "month": 8,
+   "months": [
+    8,
+    9
+   ],
+   "minutes": 239,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/6a/cd/25/6acd2504-b1ef-8988-8fe0-240a5a25e0bc/191404166871.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/pure-devotion/1894298100"
+  },
+  {
+   "id": 6781051268,
+   "title": "Lost Weekend",
+   "artist": "Phoebe Bridgers",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 189,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/aa/9e/a6/aa9ea64a-bbf2-470e-b447-fa407b4645fa/66852.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/lost-weekend/6781051268"
+  },
+  {
+   "id": 6801638566,
+   "title": "Four Tet at Alexandra Palace, London, Nov 22, 2025 (DJ Mix)",
+   "artist": "Four Tet",
+   "month": 8,
+   "months": [
+    8,
+    9
+   ],
+   "minutes": 147,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/55/09/f6/5509f634-0914-301c-53c8-4941bdfb63fd/57f97566-3d0f-4820-9f4f-8973daa95cc9.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/four-tet-at-alexandra-palace-london-nov-22-2025-dj-mix/6801638566"
+  },
+  {
+   "id": 6798895464,
+   "title": "DJ Bone FURTHER Attacks 007: Live at Freerotation (DJ Mix)",
+   "artist": "DJ Bone",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 90,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/dc/de/e7/dcdee782-99c8-ada3-eb69-f1f90edacbc8/36c26d63-30b0-4388-9369-910dc5d7b24c.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/dj-bone-further-attacks-007-live-at-freerotation-dj-mix/6798895464"
+  },
+  {
+   "id": 1691135003,
+   "title": "Last Splash (30th Anniversary Edition)",
+   "artist": "The Breeders",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 65,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/48/48/b1/4848b127-2daa-bcd0-84f6-346851cec648/191400061156.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/last-splash-30th-anniversary-edition/1691135003"
+  },
+  {
+   "id": 1850483302,
+   "title": "A Duck's Water Off My Back",
+   "artist": "Champion Trees",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 63,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4c/ea/0f/4cea0ff7-93f7-a2a8-18d4-0a74b14ec380/artwork.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/a-ducks-water-off-my-back/1850483302"
+  },
+  {
+   "id": 6796842304,
+   "title": "9 months & 50 hours",
+   "artist": "Fred again.. & LATIN MAFIA",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 60,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/90/52/6e/90526e94-89c7-8387-458f-1972f7995d48/1200214495824.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/9-months-50-hours/6796842304"
+  },
+  {
+   "id": 1877973753,
+   "title": "Spiral Staircases",
+   "artist": "Larry June, Curren$y & The Alchemist",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 60,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2e/cd/9e/2ecd9e15-a563-6804-49d3-2c129cc246e1/199316450293_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/spiral-staircases/1877973753"
+  },
+  {
+   "id": 6784718868,
+   "title": "I Must Be Dreaming",
+   "artist": "Alabama Shakes",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 54,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8c/13/b6/8c13b6a7-cc9b-2bd7-8d8a-f3255c3967e5/26UMGIM82889.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/i-must-be-dreaming/6784718868"
+  },
+  {
+   "id": 1440935425,
+   "title": "4:44",
+   "artist": "JAŸ-Z",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 52,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c2/d9/58/c2d95811-ca58-f519-4ff5-fd35f12d7c9a/00854242007545.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/4-44/1440935425"
+  },
+  {
+   "id": 1550697816,
+   "title": "Promises (feat. London Symphony Orchestra)",
+   "artist": "Floating Points, Pharoah Sanders, London Symphony Orchestra & Sam Shepherd",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 50,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/af/dc/6b/afdc6b88-b275-de4e-3098-63dff171dffb/680899009720.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/promises-feat-london-symphony-orchestra/1550697816"
+  },
+  {
+   "id": 1804746751,
+   "title": "The Great Escape (ALC Edition)",
+   "artist": "Larry June & The Alchemist",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 49,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/4b/da/a8/4bdaa8d3-27e3-8b62-0010-0e139ddb319b/199316032277_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-great-escape-alc-edition/1804746751"
+  },
+  {
+   "id": 1639656141,
+   "title": "Spaceships on the Blade",
+   "artist": "Larry June",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 47,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music112/v4/ef/1b/bd/ef1bbdf5-06f6-bab3-4ab1-1893fb367955/194690922558_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/spaceships-on-the-blade/1639656141"
+  },
+  {
+   "id": 1604634098,
+   "title": "All Hail the Queen",
+   "artist": "Queen Latifah",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 44,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/b2/73/11/b2731105-b77f-ea71-5414-6f4f6db6fe64/081227867966.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/all-hail-the-queen/1604634098"
+  },
+  {
+   "id": 1828816937,
+   "title": "Life Is Beautiful (Deluxe)",
+   "artist": "Larry June, 2 Chainz & The Alchemist",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 43,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/58/ce/d958cedd-99a7-e4ad-92a5-b8f6275b62b0/199316203639_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/life-is-beautiful-deluxe/1828816937"
+  },
+  {
+   "id": 1714903602,
+   "title": "The Night Shift",
+   "artist": "Larry June & Cardo Got Wings",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 42,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/99/46/24/994624a8-0675-bdef-f47e-0358b1ed7b9c/197342407366_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-night-shift/1714903602"
+  },
+  {
+   "id": 1497620428,
+   "title": "Live from Joshua Tree",
+   "artist": "RÜFÜS DU SOL",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 42,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/14/22/cb/1422cb8d-0909-d000-74e6-f04629a4c7d7/093624893905.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/live-from-joshua-tree/1497620428"
+  },
+  {
+   "id": 1757508981,
+   "title": "Doing It For Me",
+   "artist": "Larry June",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 37,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a5/f7/c6/a5f7c655-fa44-505b-07ea-f93b4cd4c375/197342641784_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/doing-it-for-me/1757508981"
+  },
+  {
+   "id": 1570353527,
+   "title": "Orange Print",
+   "artist": "Larry June",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 37,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/1b/fb/7d/1bfb7db2-5bde-c2b8-feee-6576650408a1/194690517006_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/orange-print/1570353527"
+  },
+  {
+   "id": 1551703598,
+   "title": "Out The Trunk",
+   "artist": "Larry June",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 29,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ab/cb/18/abcb18bf-0131-228a-4908-ed3b18d038f2/194690432378_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/out-the-trunk/1551703598"
+  },
+  {
+   "id": 6783991126,
+   "title": "Monk Movements",
+   "artist": "Jon Batiste",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 27,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/da/aa/e3/daaae3f3-bfc0-ce4e-5c4d-a1b055d2e7d4/26UMGIM78229.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/monk-movements/6783991126"
+  },
+  {
+   "id": 1551703726,
+   "title": "Adjust To The Game",
+   "artist": "Larry June",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 26,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/75/43/be/7543be0f-5f9f-0707-2120-c5a2982ee395/194690432309_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/adjust-to-the-game/1551703726"
+  },
+  {
+   "id": 1890546100,
+   "title": "FEAR",
+   "artist": "Jared Mattson, Ruban Nielson & Unknown Mortal Orchestra",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 24,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/ad/6b/eb/ad6beb2a-8e55-d39b-b54d-772336b83291/65053.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/fear/1890546100"
+  },
+  {
+   "id": 1547348965,
+   "title": "Numbers",
+   "artist": "Larry June",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 24,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/3d/ae/f3/3daef3ea-b29a-bc15-30d4-8ebe33fda78e/194690420351_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/numbers/1547348965"
+  },
+  {
+   "id": 1798301348,
+   "title": "Life Is Beautiful (Chopped Not Slopped)",
+   "artist": "Larry June, 2 Chainz & The Alchemist",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 24,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/07/57/f7/0757f715-b242-c5f5-b73f-66ceafa718ea/197342996044_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/life-is-beautiful-chopped-not-slopped/1798301348"
+  },
+  {
+   "id": 1872029190,
+   "title": "Haywire",
+   "artist": "Duff Thompson",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 22,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/20/4b/15/204b1535-68b3-16fb-4428-7c2116e6ff45/artwork.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/haywire/1872029190"
+  },
+  {
+   "id": 6791664862,
+   "title": "I SAW A TRAP DJ AND IT CHANGED MY BIO CHEMISTRY - EP",
+   "artist": "What So Not",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 20,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/fd/e3/6e/fde36e50-145e-2ddc-55dc-e47d35fbd680/612891145830.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/i-saw-a-trap-dj-and-it-changed-my-bio-chemistry-ep/6791664862"
+  },
+  {
+   "id": 1319001377,
+   "title": "Getula - EP",
+   "artist": "Be Svendsen & KMLN",
+   "month": 8,
+   "months": [
+    8
+   ],
+   "minutes": 10,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/9a/78/ab/9a78abc3-abc2-9d0a-a717-6e02967f8288/00_Cover_Art.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/getula-ep/1319001377"
+  },
+  {
+   "id": 6804851417,
+   "title": "Tomorrowland Belgium 2026: ZHU at The Great Library, Weekend 2 (DJ Mix)",
+   "artist": "ZHU",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 93,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/85/fd/69/85fd69c6-33a2-ec64-4110-209bd2e30d71/ae12d8f7-8039-403f-971a-ef6931ffe023.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/tomorrowland-belgium-2026-zhu-at-the-great-library/6804851417"
+  },
+  {
+   "id": 6804021807,
+   "title": "NEVER ENOUGH: VERSIONS",
+   "artist": "Turnstile",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 71,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/51/39/7a/51397ad5-74d6-f7a7-3500-049082840907/075679560636.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/never-enough-versions/6804021807"
+  },
+  {
+   "id": 693387639,
+   "title": "This Is Happening",
+   "artist": "LCD Soundsystem",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 54,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/96/92/e6/9692e643-bc82-ae9c-2791-1e26c8fb141e/5099964204352.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/this-is-happening/693387639"
+  },
+  {
+   "id": 1895782338,
+   "title": "Obsessions",
+   "artist": "Hot Since 82",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 48,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/05/54/0f/05540f06-0a33-cae9-4231-5f3317170bfb/cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/obsessions/1895782338"
+  },
+  {
+   "id": 580708175,
+   "title": "Led Zeppelin IV (Remastered)",
+   "artist": "Led Zeppelin",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 48,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5c/15/9b/5c159b27-95ca-b9a7-84e3-28e795fffd39/dj.kvkrpptq.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/led-zeppelin-iv-remastered/580708175"
+  },
+  {
+   "id": 1826121102,
+   "title": "Comafields / Imaginary Festival - EP",
+   "artist": "Burial",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 44,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/a9/cd/1b/a9cd1bfa-cd9f-e909-4395-671a522e10d0/dj.ewwqevtk.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/comafields-imaginary-festival-ep/1826121102"
+  },
+  {
+   "id": 1412872568,
+   "title": "The College Dropout",
+   "artist": "Kanye West",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 39,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/0d/73/b1/0d73b181-2716-f7a6-a340-0a3f81eacfb9/06UMGIM15686.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-college-dropout/1412872568"
+  },
+  {
+   "id": 6784796069,
+   "title": "Black Boy (Alternative)",
+   "artist": "Dahi",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 36,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/c9/15/f1/c915f103-2e61-235f-a9d6-9c7a7126e073/8721555614062.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/black-boy-alternative/6784796069"
+  },
+  {
+   "id": 1210199019,
+   "title": "Some Twist",
+   "artist": "Michael Nau",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 35,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/62/33/8e/62338ee8-c631-6dc3-5452-e863a4fc104b/656605355665.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/some-twist/1210199019"
+  },
+  {
+   "id": 1706428459,
+   "title": "Aja",
+   "artist": "Steely Dan",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 29,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/c2/3c/54/c23c5414-20d1-7aea-f0f5-187974c58d65/23UMGIM79990.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/aja/1706428459"
+  },
+  {
+   "id": 6783571689,
+   "title": "The Seams",
+   "artist": "James Ivy",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 25,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8b/da/1a/8bda1a2e-e1d3-908d-34b4-2d742ba2694b/829299292336.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-seams/6783571689"
+  },
+  {
+   "id": 6809043029,
+   "title": "GUNN TAPE",
+   "artist": "Cookin Soul",
+   "month": 9,
+   "months": [
+    9
+   ],
+   "minutes": 17,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2f/3e/13/2f3e1315-05e6-899d-6899-37640eda8965/artwork.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/gunn-tape/6809043029"
+  },
+  {
+   "id": 6801678375,
+   "title": "Tomorrowland Belgium 2026: LP Giobbi at Crystal Garden, Weekend 2 (DJ Mix)",
+   "artist": "LP Giobbi",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 74,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/88/a8/db/88a8db97-38df-00a9-b1d0-68d347930524/9e23d12d-1bd9-4dea-b5f7-033dcbc375fb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/tomorrowland-belgium-2026-lp-giobbi-at-crystal-garden/6801678375"
+  },
+  {
+   "id": 6825875447,
+   "title": "Head Trip (DJ Mix)",
+   "artist": "Peggy Gou & Four Tet",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 61,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/63/f3/48/63f348b3-f361-df18-3b05-f9ce1e682423/7d6f15b0-fd28-44c6-a146-109e84f8c709.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/head-trip-dj-mix/6825875447"
+  },
+  {
+   "id": 6774172428,
+   "title": "The Singer in My Band",
+   "artist": "This Is Lorelei",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 47,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/43/86/37/438637b7-d063-02d4-e1bd-5b3c6be6f9aa/191401221771.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-singer-in-my-band/6774172428"
+  },
+  {
+   "id": 278911460,
+   "title": "The Low End Theory",
+   "artist": "A Tribe Called Quest",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 46,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e0/14/c8/e014c80a-425b-e01a-1124-cee985bcb5e6/dj.qafpkddz.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-low-end-theory/278911460"
+  },
+  {
+   "id": 6781090649,
+   "title": "DIGITiSE",
+   "artist": "HAAi",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 44,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/06/c6/a2/06c6a20f-a553-57ec-c832-79ec76a1a105/5400863212117.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/digitise/6781090649"
+  },
+  {
+   "id": 6790866923,
+   "title": "Rubber Soul (2026 Mix)",
+   "artist": "The Beatles",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 36,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/c0/2b/d2c02b49-76e8-a0dc-9311-e9c3644138ed/26UMGIM15219.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/rubber-soul-2026-mix/6790866923"
+  },
+  {
+   "id": 1441164524,
+   "title": "Help!",
+   "artist": "The Beatles",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 34,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/1a/19/db/1a19db26-17ad-b986-11a9-f72ac7a6194b/18UMGIM31214.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/help/1441164524"
+  },
+  {
+   "id": 1027465077,
+   "title": "Surfer Rosa (2007 Remaster)",
+   "artist": "Pixies",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 34,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/68/b7/c0/68b7c018-dc15-f44a-2611-be10237fc9a5/652637080308.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/surfer-rosa-2007-remaster/1027465077"
+  },
+  {
+   "id": 1479311291,
+   "title": "On Any Normal Monday",
+   "artist": "The Cleaners From Venus",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 32,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music123/v4/19/78/2d/19782d2c-f775-891d-99dc-fd9d891b43f2/artwork.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/on-any-normal-monday/1479311291"
+  },
+  {
+   "id": 1440858699,
+   "title": "In Utero (20th Anniversary Edition)",
+   "artist": "Nirvana",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 24,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e3/20/03/e32003a4-99bc-1c70-40ba-001882f35dba/00602537526840.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/in-utero-20th-anniversary-edition/1440858699"
+  },
+  {
+   "id": 1441164416,
+   "title": "A Hard Day's Night",
+   "artist": "The Beatles",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 22,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/db/a2/7a/dba27a46-3685-508d-d32e-a0e73cc82251/00602567713296.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/a-hard-days-night/1441164416"
+  },
+  {
+   "id": 7060469,
+   "title": "Doolittle",
+   "artist": "Pixies",
+   "month": 10,
+   "months": [
+    10
+   ],
+   "minutes": 20,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/34/07/72/34077276-8f67-c638-8c4f-73dd89d2dfab/5014436905025.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/doolittle/7060469"
+  },
+  {
+   "id": 1537809701,
+   "title": "There Is Love in You (Expanded Edition)",
+   "artist": "Four Tet",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 101,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/b5/09/30/b50930fc-c3e6-93ea-d146-de291b3e101a/3663729136985_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/there-is-love-in-you-expanded-edition/1537809701"
+  },
+  {
+   "id": 1805175466,
+   "title": "Tuff Times Never Last",
+   "artist": "Kokoroko",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 86,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/eb/e0/64/ebe064c9-513b-b546-9e91-f34d17f88b3c/5034644578637.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/tuff-times-never-last/1805175466"
+  },
+  {
+   "id": 1440846597,
+   "title": "The Band (Remastered)",
+   "artist": "The Band",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 71,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music122/v4/ca/b2/06/cab20688-46b7-e7be-c64a-dbbeeb2fc864/15UMGIM06558.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-band-remastered/1440846597"
+  },
+  {
+   "id": 6833602699,
+   "title": "Sunflower Sound System: Floating Points at Head Trip 2026 (DJ Mix)",
+   "artist": "Floating Points",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 67,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/3d/c8/d2/3dc8d2a2-d650-31cb-8dcd-561b9d4d5018/1160e753-3836-4d0b-90f1-962f4f6d2fdf.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/sunflower-sound-system-floating-points-at-head-trip/6833602699"
+  },
+  {
+   "id": 1569903707,
+   "title": "The Mountain Will Fall",
+   "artist": "DJ Shadow",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 54,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/d1/a7/35/d1a73563-cf00-4124-3d8b-e719821260e3/196006788285.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/the-mountain-will-fall/1569903707"
+  },
+  {
+   "id": 1440811595,
+   "title": "Born to Die",
+   "artist": "Lana Del Rey",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 50,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5f/d9/63/5fd96387-45fa-6b94-afd8-7b2c4a24a93b/11UMGIM38959.rgb.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/born-to-die/1440811595"
+  },
+  {
+   "id": 6792085051,
+   "title": "Dopamine Chamber",
+   "artist": "Fontaines D.C.",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 43,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/24/10/8c/24108c9c-845b-40f3-6175-9effb95e1d5c/191404167373.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/dopamine-chamber/6792085051"
+  },
+  {
+   "id": 6785585761,
+   "title": "Róisín",
+   "artist": "Ciarán",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 40,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/2c/fd/892cfd2c-9b98-ef1c-8ce6-5f828eede81d/5054429212549.png/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/r%C3%B3is%C3%ADn/6785585761"
+  },
+  {
+   "id": 6826385679,
+   "title": "BULLDAWG: GRAVEYARD SHIFT",
+   "artist": "Kenny Mason",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 39,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/b2/dc/1a/b2dc1aa3-94a3-248e-c032-24a7be4e25b9/075679551115.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/bulldawg-graveyard-shift/6826385679"
+  },
+  {
+   "id": 6808779769,
+   "title": "Here, Forever",
+   "artist": "MPH",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 39,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/de/45/56/de455616-cc31-3381-68d0-63ee50ac92ae/823375291725_Cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/here-forever/6808779769"
+  },
+  {
+   "id": 1791076101,
+   "title": "Hyperview",
+   "artist": "Title Fight",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 33,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d2/11/3e/d2113e48-6044-cbd8-132a-1d8225ba5877/artwork.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/hyperview/1791076101"
+  },
+  {
+   "id": 6791242611,
+   "title": "Have a few days off",
+   "artist": "K-LONE",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 25,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d7/2a/58/d72a58ea-3d7a-45ea-cda5-52347558315b/17010.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/have-a-few-days-off/6791242611"
+  },
+  {
+   "id": 6801692287,
+   "title": "Heavy Is The Crown",
+   "artist": "Anderson .Paak & Cordae",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 25,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/2b/81/23/2b8123af-f191-32ea-e856-fc4ad33599b6/199316732108_cover.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/heavy-is-the-crown/6801692287"
+  },
+  {
+   "id": 1876077207,
+   "title": "campthehills",
+   "artist": "campthehills",
+   "month": 11,
+   "months": [
+    11
+   ],
+   "minutes": 23,
+   "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/8d/5d/8c/8d5d8c1e-e060-87bf-f531-3533a3100c38/663918855492.jpg/200x200bb.jpg",
+   "url": "https://music.apple.com/us/album/campthehills/1876077207"
+  }
+ ]
+}

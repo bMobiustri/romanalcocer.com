@@ -1,0 +1,94 @@
+---
+// Bar chart: a column per month, each bar a stack of covers. Tap a cover for a closer look.
+// Used by the Books page (via YearChart) and the Music page.
+interface Item { id: number; title: string; by: string; cover: string; url: string | null; month: number; status: string; links?: { label: string; url: string }[] }
+interface Props { id: string; heading: string; items: Item[]; selected?: number; aspect?: string; note?: string; tall?: boolean }
+const { id, heading, items, selected, aspect = '2 / 3', note, tall = false } = Astro.props;
+const months = Array.from({ length: 12 }, (_, i) => ({
+  name: new Date(2000, i, 1).toLocaleDateString('en-US', { month: 'long' }),
+  items: items.filter((b) => b.month === i + 1),
+}));
+const first = items.find((b) => b.id === selected) ?? items[items.length - 1];
+---
+<section class:list={["month-chart", { tall }]} aria-labelledby={id} style={`--aspect: ${aspect}`}>
+  <h2 id={id}>{heading}</h2>
+  <p class="meta">Tap for a closer look.{note && ` ${note}`}</p>
+
+  <div class="bars">
+    {months.map((m) => (
+      <div class="month" role="group" aria-label={`${m.name}: ${m.items.length}`}>
+        <span class="count" aria-hidden="true">{m.items.length || ''}</span>
+        <div class="stack">
+          {m.items.map((b) => (
+            <button type="button" title={b.title} aria-label={`${b.title} by ${b.by}`} aria-pressed={b.id === first.id ? 'true' : 'false'}
+              data-title={b.title} data-author={b.by} data-url={b.links ? undefined : b.url} data-status={b.status} data-links={b.links && JSON.stringify(b.links)}>
+              {b.cover ? <img src={b.cover} alt="" loading={tall ? "lazy" : undefined} /> : <span class="blank">{b.title}</span>}
+            </button>
+          ))}
+        </div>
+        <span class="label" aria-hidden="true">{m.name.slice(0, 3)}</span>
+      </div>
+    ))}
+  </div>
+
+  {first && (
+    <div class="pick" aria-live="polite">
+      <img src={first.cover} alt="" />
+      <div>
+        <a class="title" href={(!first.links && first.url) || undefined}>{first.title}</a>
+        <div class="author">{first.by}</div>
+        <div class="meta status">{first.status}</div>
+        {first.links && <div class="links">{first.links.map((l) => <a href={l.url}>{l.label}</a>)}</div>}
+      </div>
+    </div>
+  )}
+</section>
+
+<style>
+  .month-chart { margin: 1.8rem 0 2.6rem; }
+  .month-chart h2 { margin-top: 0; }
+  .bars { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(3px, 1vw, 8px); align-items: end; margin-top: 1.4rem; }
+  .month { text-align: center; }
+  .count { font-size: 0.85rem; font-weight: 600; }
+  .stack { display: flex; flex-direction: column-reverse; gap: 2px; padding-bottom: 2px; border-bottom: 3px solid var(--accent); }
+  .stack button { position: relative; display: block; width: 100%; aspect-ratio: var(--aspect); padding: 0; border: 0; border-radius: 2px; background: var(--rule); cursor: pointer; }
+  .stack img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 2px; }
+  .stack .blank { position: absolute; inset: 0; overflow: hidden; font: 0.5rem/1.2 var(--font-body); color: var(--muted); }
+  .stack button[aria-pressed='true'], .stack button:focus-visible { outline: 3px solid var(--accent); z-index: 1; }
+  /* Big years: on wide screens the chart outgrows the text column and each bar is two covers across. */
+  @media (min-width: 900px) {
+    .tall .bars { width: min(1080px, 100vw - 5rem); margin-left: 50%; transform: translateX(-50%); gap: 12px; }
+    .tall .stack { flex-flow: row wrap-reverse; }
+    .tall .stack button { width: calc(50% - 1px); }
+  }
+  .label { font-size: 0.72rem; color: var(--muted); }
+  .pick { display: flex; align-items: center; gap: 1rem; min-height: 9rem; margin-top: 1.4rem; }
+  .pick img { width: 6rem; max-height: 9rem; object-fit: contain; flex: none; }
+  .pick .title:not([href]) { color: inherit; }
+  .pick .links { display: flex; gap: 1rem; font-size: 0.9rem; }
+  /* Tall charts: keep the details on screen while tapping around. */
+  .tall .pick { position: sticky; bottom: 0; z-index: 2; min-height: 0; padding: 0.7rem 0; background: var(--bg); border-top: 1px solid var(--rule); }
+  .tall .pick img { width: 4.5rem; }
+  .pick .title { font-size: 1.1rem; font-weight: 600; line-height: 1.25; }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.month-chart').forEach((chart) => {
+    const buttons = chart.querySelectorAll<HTMLButtonElement>('.stack button');
+    const img = chart.querySelector<HTMLImageElement>('.pick img')!;
+    const link = chart.querySelector<HTMLAnchorElement>('.pick .title')!;
+    buttons.forEach((b) => b.addEventListener('click', () => {
+      buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      const cover = b.querySelector('img');
+      img.hidden = !cover;
+      if (cover) img.src = cover.src;
+      link.textContent = b.dataset.title!;
+      if (b.dataset.url) link.href = b.dataset.url; else link.removeAttribute('href');
+      chart.querySelector('.pick .author')!.textContent = b.dataset.author!;
+      chart.querySelector('.pick .status')!.textContent = b.dataset.status!;
+      chart.querySelector('.pick .links')?.replaceChildren(
+        ...JSON.parse(b.dataset.links || '[]').map((l: { label: string; url: string }) => Object.assign(document.createElement('a'), { href: l.url, textContent: l.label })),
+      );
+    }));
+  });
+</script>

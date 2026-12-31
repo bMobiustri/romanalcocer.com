@@ -1,0 +1,113 @@
+---
+import Base from '../layouts/Base.astro';
+import MonthChart from '../components/MonthChart.astro';
+import { albumLinks } from '../lib/album-links';
+import data from '../data/albums.json';
+import listening from '../data/listening-2026.json';
+
+const year = '2026';
+const albums = data[year]; // already in rank order
+const fmt = (d: string) => new Date(d + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' });
+const sections = [
+  { title: 'Top 10', items: albums.filter((a) => a.rank && a.rank <= 10) },
+  { title: '11–20', items: albums.filter((a) => a.rank && a.rank > 10) },
+  { title: 'The rest', items: albums.filter((a) => a.tier) },
+];
+const mon = (m: number) => new Date(2000, m - 1, 1).toLocaleDateString('en-US', { month: 'short' });
+const time = (min: number) => (min < 60 ? `${min} minutes` : `${(min / 60).toFixed(1)} hours`);
+const played = listening.albums.map((a) => ({
+  ...a, by: a.artist, links: albumLinks(a), status: `${a.months.map(mon).join(', ')} · ${time(a.minutes)} this year`,
+}));
+const most = [...listening.albums].sort((a, b) => b.minutes - a.minutes)[0];
+const through = new Date(listening.through + 'T00:00:00').toLocaleDateString('en-US', { month: 'long', day: 'numeric' });
+---
+<Base title="Music" description="Albums I listened to, by year.">
+  <h1>Music</h1>
+  <MonthChart id={`albums-${year}`} heading={`${played.length} albums in ${year}`} items={played} selected={most.id} aspect="1" tall note={`Through ${through}.`} />
+
+  <h2 id="top">Top albums released in {year}</h2>
+
+  <div class="toggle" role="group" aria-label="View">
+    <button data-view="grid" aria-pressed="true">Gallery</button>
+    <button data-view="list" aria-pressed="false">List</button>
+  </div>
+
+  {sections.map((s) => (
+    <section>
+      <h3>{s.title}</h3>
+      <div class="grid">
+        {s.items.map((a) => (
+          <div>
+          <a class="cover" href={a.url} aria-label={`${a.title} by ${a.artist}`}>
+            <img src={a.cover} alt="" loading="lazy" />
+            <span class="info" aria-hidden="true">
+              <strong>{a.rank && `${a.rank}. `}{a.title}</strong>
+              <span>{a.artist}</span>
+              <span class="when">{a.genre}</span>
+            </span>
+          </a>
+          <div class="hear">{albumLinks(a).map((l) => <a href={l.url} aria-label={`${a.title} on ${l.label}`}>{l.label}</a>)}</div>
+          </div>
+        ))}
+      </div>
+      <ul class="list">
+        {s.items.map((a) => (
+          <li>
+            <span class="meta">{a.rank}</span>
+            <span>{a.title}<span class="meta"> — {a.artist}, {fmt(a.released)}</span><span class="hear">{albumLinks(a).map((l) => <a href={l.url} aria-label={`${a.title} on ${l.label}`}>{l.label}</a>)}</span></span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  ))}
+</Base>
+
+<style>
+  .hear { display: flex; flex-wrap: wrap; gap: 0 0.8rem; font-size: 0.78rem; line-height: 1.9; }
+  .toggle { display: inline-flex; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; margin: 0.5rem 0 1.5rem; }
+  .toggle button {
+    font: inherit; font-size: 0.85rem; padding: 0.3rem 0.8rem; border: 0; background: transparent; color: var(--muted); cursor: pointer;
+  }
+  .toggle button[aria-pressed="true"] { background: var(--fg); color: var(--bg); }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(6.5rem, 1fr)); gap: 0.9rem; }
+  .cover { position: relative; display: block; aspect-ratio: 1; background: var(--rule); border-radius: 3px; overflow: hidden; box-shadow: 0 1px 2px rgba(0,0,0,0.12); text-decoration: none; }
+  .cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
+  .cover .info {
+    position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: flex-end; gap: 0.1rem;
+    padding: 0.5rem; font-size: 0.72rem; line-height: 1.3; color: #fff;
+    background: linear-gradient(to top, rgba(0,0,0,0.88) 0%, rgba(0,0,0,0.72) 60%, rgba(0,0,0,0.35) 100%);
+    opacity: 0; transition: opacity 120ms ease;
+  }
+  .cover .info strong { font-weight: 600; }
+  .cover .info .when { opacity: 0.8; }
+  .cover .info .stars { font-size: 0.7rem; }
+  .cover:hover .info, .cover:focus-visible .info { opacity: 1; }
+  @media (hover: none) { .cover:active .info { opacity: 1; } }
+  .nocover { display: flex; align-items: center; justify-content: center; height: 100%; padding: 0.5rem; text-align: center; font-size: 0.75rem; line-height: 1.25; color: var(--muted); }
+
+  .list { list-style: none; padding: 0; margin: 0; }
+  .list li { display: grid; grid-template-columns: 2rem 1fr; gap: 0.75rem; padding: 0.3rem 0; }
+  .stars { letter-spacing: 0.05em; }
+  .review { margin-top: 0.15rem; font-size: 0.92rem; }
+  .review summary { cursor: pointer; }
+  .review p { margin: 0.3rem 0 0.4rem; }
+
+  body[data-view="list"] .grid { display: none; }
+  body:not([data-view="list"]) .list { display: none; }
+</style>
+
+<script>
+  const KEY = 'music-view';
+  const body = document.body;
+  const buttons = document.querySelectorAll<HTMLButtonElement>('.toggle button');
+  function apply(view: string) {
+    body.dataset.view = view;
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.view === view)));
+    try { localStorage.setItem(KEY, view); } catch {}
+  }
+  let saved = 'grid';
+  try { saved = localStorage.getItem(KEY) || 'grid'; } catch {}
+  apply(saved);
+  buttons.forEach((b) => b.addEventListener('click', () => apply(b.dataset.view!)));
+</script>
