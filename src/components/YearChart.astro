@@ -1,0 +1,93 @@
+---
+// Bar chart of one year's books: a column per month, each bar a stack of covers.
+// Reads books.json, so it updates with the weekly sync. Pinned books: year-chart.json.
+import books from '../data/books.json';
+import pins from '../data/year-chart.json';
+
+interface Props { year: number; }
+const { year } = Astro.props;
+type Item = { id: number; title: string; author: string; cover: string; url: string | null; month: number; done: boolean };
+
+const pinned = ((pins as Record<string, any>)[year] ?? []) as (Omit<Item, 'done'>)[];
+const isPinned = (id: number) => pinned.some((p) => p.id === id);
+const items: Item[] = [
+  ...books
+    .filter((b) => b.finished?.startsWith(`${year}-`) && !isPinned(b.id))
+    .sort((a, b) => a.finished!.localeCompare(b.finished!))
+    .map((b) => ({ ...b, month: Number(b.finished!.slice(5, 7)), done: true })),
+  ...pinned.map((p) => ({ ...p, done: books.some((b) => b.id === p.id && b.finished) })),
+];
+const months = Array.from({ length: 12 }, (_, i) => ({
+  name: new Date(2000, i, 1).toLocaleDateString('en-US', { month: 'long' }),
+  items: items.filter((b) => b.month === i + 1),
+}));
+const status = (b: Item) => (b.done ? `Finished in ${months[b.month - 1].name}` : 'Almost done');
+const first = items[items.length - 1];
+---
+<section class="year-chart" aria-labelledby={`chart-${year}`}>
+  <h2 id={`chart-${year}`}>{items.length} books in {year}</h2>
+  <p class="meta">Each cover sits in the month I finished it. Tap one for a closer look.</p>
+
+  <div class="bars">
+    {months.map((m) => (
+      <div class="month" role="group" aria-label={`${m.name}: ${m.items.length}`}>
+        <span class="count" aria-hidden="true">{m.items.length || ''}</span>
+        <div class="stack">
+          {m.items.map((b) => (
+            <button type="button" title={b.title} aria-label={`${b.title} by ${b.author}`} aria-pressed={b === first ? 'true' : 'false'}
+              data-title={b.title} data-author={b.author} data-url={b.url} data-status={status(b)}>
+              {b.cover ? <img src={b.cover} alt="" /> : <span class="blank">{b.title}</span>}
+            </button>
+          ))}
+        </div>
+        <span class="label" aria-hidden="true">{m.name.slice(0, 3)}</span>
+      </div>
+    ))}
+  </div>
+
+  {first && (
+    <div class="pick" aria-live="polite">
+      <img src={first.cover} alt="" />
+      <div>
+        <a class="title" href={first.url || undefined}>{first.title}</a>
+        <div class="author">{first.author}</div>
+        <div class="meta status">{status(first)}</div>
+      </div>
+    </div>
+  )}
+</section>
+
+<style>
+  .year-chart { margin: 1.8rem 0 2.6rem; }
+  .year-chart h2 { margin-top: 0; }
+  .bars { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(3px, 1vw, 8px); align-items: end; margin-top: 1.4rem; }
+  .month { text-align: center; }
+  .count { font-size: 0.85rem; font-weight: 600; }
+  .stack { display: flex; flex-direction: column-reverse; gap: 2px; padding-bottom: 2px; border-bottom: 3px solid var(--accent); }
+  .stack button { position: relative; display: block; width: 100%; aspect-ratio: 2 / 3; padding: 0; border: 0; border-radius: 2px; background: var(--rule); cursor: pointer; }
+  .stack img { position: absolute; inset: 0; width: 100%; height: 100%; border-radius: 2px; }
+  .stack .blank { position: absolute; inset: 0; overflow: hidden; font: 0.5rem/1.2 var(--font-body); color: var(--muted); }
+  .stack button[aria-pressed='true'], .stack button:focus-visible { outline: 3px solid var(--accent); z-index: 1; }
+  .label { font-size: 0.72rem; color: var(--muted); }
+  .pick { display: flex; align-items: center; gap: 1rem; min-height: 9rem; margin-top: 1.4rem; }
+  .pick img { width: 6rem; max-height: 9rem; object-fit: contain; flex: none; }
+  .pick .title { font-size: 1.1rem; font-weight: 600; line-height: 1.25; }
+</style>
+
+<script>
+  document.querySelectorAll<HTMLElement>('.year-chart').forEach((chart) => {
+    const buttons = chart.querySelectorAll<HTMLButtonElement>('.stack button');
+    const img = chart.querySelector<HTMLImageElement>('.pick img')!;
+    const link = chart.querySelector<HTMLAnchorElement>('.pick .title')!;
+    buttons.forEach((b) => b.addEventListener('click', () => {
+      buttons.forEach((x) => x.setAttribute('aria-pressed', String(x === b)));
+      const cover = b.querySelector('img');
+      img.hidden = !cover;
+      if (cover) img.src = cover.src;
+      link.textContent = b.dataset.title!;
+      if (b.dataset.url) link.href = b.dataset.url; else link.removeAttribute('href');
+      chart.querySelector('.pick .author')!.textContent = b.dataset.author!;
+      chart.querySelector('.pick .status')!.textContent = b.dataset.status!;
+    }));
+  });
+</script>

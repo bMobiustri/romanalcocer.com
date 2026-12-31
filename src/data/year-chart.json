@@ -1,0 +1,13 @@
+{
+  "_comment": "Books pinned to a month of the year chart, by Readwise id, whatever their finish date. Used while a book is still in progress; once it syncs as finished, the chart drops the 'almost done' note by itself.",
+  "2026": [
+    {
+      "id": 3555381,
+      "month": 12,
+      "title": "Sixty Days and Counting",
+      "author": "Kim Stanley Robinson",
+      "cover": "https://bookwise.com/product/cover/579250098252344724/sixty-days-and-counting-kim-stanley-robinson?w=320",
+      "url": "https://readwise.io/books/9780553903508/"
+    }
+  ]
+}

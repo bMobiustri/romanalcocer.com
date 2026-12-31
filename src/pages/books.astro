@@ -1,5 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
+import YearChart from '../components/YearChart.astro';
 import books from '../data/books.json';
 
 type Book = { id: number; title: string; author: string; cover: string; finished: string | null; rating: number | null; review: string | null; url: string | null };
@@ -24,6 +25,8 @@ const fmtLong = (d: string | null) => d ? new Date(d + 'T00:00:00').toLocaleDate
     Everything I've finished, most recent first: {all.length} books over {dated} years.
     Synced from my Readwise library; ratings are out of five.
   </p>
+
+  <YearChart year={2026} />
 
   <div class="toggle" role="group" aria-label="View">
     <button data-view="grid" aria-pressed="true">Gallery</button>
