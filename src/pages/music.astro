@@ -11,7 +11,7 @@ const fmt = (d: string) => new Date(d + 'T00:00:00').toLocaleDateString('en-US',
 const sections = [
   { title: 'Top 10', items: albums.filter((a) => a.rank && a.rank <= 10) },
   { title: '11–20', items: albums.filter((a) => a.rank && a.rank > 10) },
-  { title: 'The rest', items: albums.filter((a) => a.tier) },
+  { title: 'The rest', items: albums.filter((a) => !a.rank) },
 ];
 const mon = (m: number) => new Date(2000, m - 1, 1).toLocaleDateString('en-US', { month: 'short' });
 const time = (min: number) => (min < 60 ? `${min} minutes` : `${(min / 60).toFixed(1)} hours`);
@@ -23,9 +23,9 @@ const through = new Date(listening.through + 'T00:00:00').toLocaleDateString('en
 ---
 <Base title="Music" description="Albums I listened to, by year.">
   <h1>Music</h1>
-  <MonthChart id={`albums-${year}`} heading={`${played.length} albums in ${year}`} items={played} selected={most.id} aspect="1" tall note={`Through ${through}.`} />
+  <MonthChart id={`albums-${year}`} heading={`Albums I played in ${year}, old and new`} items={played} selected={most.id} aspect="1" tall note={`${played.length} albums through ${through}.`} />
 
-  <h2 id="top">Top albums released in {year}</h2>
+  <h2 id="top" class="part">Top albums released in {year}</h2>
 
   <div class="toggle" role="group" aria-label="View">
     <button data-view="grid" aria-pressed="true">Gallery</button>
@@ -63,6 +63,9 @@ const through = new Date(listening.through + 'T00:00:00').toLocaleDateString('en
 </Base>
 
 <style>
+  /* Two separate lists, each under its own heavy rule. */
+  .part, :global(main .month-chart h2) { margin: 0 0 0.6rem; padding-top: 0.9rem; border-top: 3px solid var(--fg); font-size: 1.6rem; }
+  .part { margin-top: 3.5rem; }
   .hear { display: flex; flex-wrap: wrap; gap: 0 0.8rem; font-size: 0.78rem; line-height: 1.9; }
   .toggle { display: inline-flex; border: 1px solid var(--rule); border-radius: 4px; overflow: hidden; margin: 0.5rem 0 1.5rem; }
   .toggle button {

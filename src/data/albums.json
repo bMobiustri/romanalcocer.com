@@ -503,6 +503,114 @@
       "tier": null,
       "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/89/2c/fd/892cfd2c-9b98-ef1c-8ce6-5f828eede81d/5054429212549.png/400x400bb.jpg",
       "url": "https://music.apple.com/us/album/r%C3%B3is%C3%ADn/6785585761"
+    },
+    {
+      "id": 6789739137,
+      "title": "Popstar",
+      "artist": "Tinashe",
+      "released": "2026-09-25",
+      "month": 9,
+      "genre": "Pop",
+      "rank": null,
+      "tier": null,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/33/26/5a/33265a39-a36e-9455-716c-0e63a9173b29/075679570758.jpg/400x400bb.jpg",
+      "url": "https://music.apple.com/us/album/popstar/6789739137"
+    },
+    {
+      "id": 1844710034,
+      "title": "Singin’ to an Empty Chair",
+      "artist": "Ratboys",
+      "released": "2026-02-06",
+      "month": 2,
+      "genre": "Alternative",
+      "rank": null,
+      "tier": null,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/f5/5f/1a/f55f1a6e-fa52-d1c2-206e-93ab0d318268/3328.jpg/400x400bb.jpg",
+      "url": "https://music.apple.com/us/album/singin-to-an-empty-chair/1844710034"
+    },
+    {
+      "id": 1892436329,
+      "title": "Emotional Junglist",
+      "artist": "Nia Archives",
+      "released": "2026-07-17",
+      "month": 7,
+      "genre": "Electronic",
+      "rank": null,
+      "tier": null,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/48/67/60/4867606c-1b5c-cd02-b6d3-cade77abd110/26UMGIM39397.rgb.jpg/400x400bb.jpg",
+      "url": "https://music.apple.com/us/album/emotional-junglist/1892436329"
+    },
+    {
+      "id": 1876846303,
+      "title": "Train on the Island",
+      "artist": "Aldous Harding",
+      "released": "2026-05-08",
+      "month": 5,
+      "genre": "Alternative",
+      "rank": null,
+      "tier": null,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/71/87/11/7187119a-dca7-bc82-6bd8-e369a982bad0/191400087378.png/400x400bb.jpg",
+      "url": "https://music.apple.com/us/album/train-on-the-island/1876846303"
+    },
+    {
+      "id": 1892543099,
+      "title": "IT'S BEEN AWFUL",
+      "artist": "Isaiah Rashad",
+      "released": "2026-05-01",
+      "month": 5,
+      "genre": "Hip-Hop/Rap",
+      "rank": null,
+      "tier": null,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/4f/fd/27/4ffd274c-e2cd-078e-8e2a-8c0e33d33090/093624858119.jpg/400x400bb.jpg",
+      "url": "https://music.apple.com/us/album/its-been-awful/1892543099"
+    },
+    {
+      "id": 1870715298,
+      "title": "Little Wide Open",
+      "artist": "Kevin Morby",
+      "released": "2026-05-15",
+      "month": 5,
+      "genre": "Alternative",
+      "rank": null,
+      "tier": null,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/d9/ed/a5/d9eda5bd-06a0-af77-9f9e-74bda5ee061d/61710.jpg/400x400bb.jpg",
+      "url": "https://music.apple.com/us/album/little-wide-open/1870715298"
+    },
+    {
+      "id": 1846434012,
+      "title": "URGH",
+      "artist": "Mandy, Indiana",
+      "released": "2026-02-06",
+      "month": 2,
+      "genre": "Electronic",
+      "rank": null,
+      "tier": null,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/15/ad/06/15ad06af-36f4-978f-542c-a4c37f77c296/59392.jpg/400x400bb.jpg",
+      "url": "https://music.apple.com/us/album/urgh/1846434012"
+    },
+    {
+      "id": 1878362451,
+      "title": "I Built You A Tower",
+      "artist": "Death Cab for Cutie",
+      "released": "2026-06-05",
+      "month": 6,
+      "genre": "Alternative",
+      "rank": null,
+      "tier": null,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/c9/89/87/c98987bd-3093-5826-7b2c-960df8c713ba/0045778817061.png/400x400bb.jpg",
+      "url": "https://music.apple.com/us/album/i-built-you-a-tower/1878362451"
+    },
+    {
+      "id": 1867530577,
+      "title": "WOR$T GIRL IN AMERICA",
+      "artist": "Slayyyter",
+      "released": "2026-03-27",
+      "month": 3,
+      "genre": "Pop",
+      "rank": null,
+      "tier": null,
+      "cover": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/e7/41/d8/e741d8f3-f8db-d401-5d93-fdfd69d8f17e/196873835891.jpg/400x400bb.jpg",
+      "url": "https://music.apple.com/us/album/wor%24t-girl-in-america/1867530577"
     }
   ]
 }
